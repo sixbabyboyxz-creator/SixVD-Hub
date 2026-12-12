@@ -1,1 +1,558 @@
-return(function(...)local J={"+5\\58RLPDrl-IF@(-DXtuSd2&/t1.";"+Z>q#8-5!#cmZ`O\'ZI";"+LAtS6-m\\\\tWd=tYWmR","+I7C]P&bZUVJroA";"+fTS,*6Nh","+SgW$;LPDrl-I+[m-DXtuSd2Jot1GG_6B\"","+5n5,2-D@@","+-Z91(tb";"+5+pL2","+Z0Ot$RdV07mVf:q&n";"+I@dt/+l:(g\'=\'KLYA[","+6Lt5:","+YGl%a-X\'.";"+63bRY\'=r";"+4r?jiMA[tit_MF.44";"+ZgJIO","+dO,tgSd<<X-D@Tb-!?7-S<","+dqcfqR`";"+dI\\d8","+-X\';IPg";"+MJsW)fM,Lj5XrOsmW";"+d^nTi-X\'c?Sh+","+4R``QPA9ef6L7j3-irI3PCX3rSh\\7E2G7*eSYVT\\-I+tQP:[`)";"+5F6-+t5Kp_\'qaB7SdB?3S4ApcSc=";"+4LLs4","+5\\5*s-A";"+FHA@C";"+fsK;8";"+YJL\'N-XLB#PWsGMSh-dPWQD#f\'^R","+d7Yr*6Ltfr";"+t%>\\m\\n^Bu6NAgf";"++EVit-iE","+mZa1\\-X\'.";"+d@`RG6eX[.6m";"+Fen`AJR!=2f_#<u44","+d@`R;6\'_g3";"+-];PfITEI9\'<g%R4U#";"+d7B=g5h.VU-Z9O/\'@@93tTHD0t`ST","+mZ`;8\'\'_$WZZtOAFf";"+fT-P2\'7r";"+5n5OnPe5].6NAWQ-s5X2PAXW?6m";"+Z/8C]d<=cP-m\"(XWoM";"+5EF\'f\'^=f#\'Q";"+\'Wiq9M.0;KMJ(r4Z^";"+R-HPA";"+YGl%a-XLYete","+Zg!p>-W","+YVBk";"+J-eP^MR.3sJt<GsJKu";"+LG4e(t`Zs","+5$As_-A","+4L)9$SY8He\'^R","+S[Ul0Lt","+f%:P*L@Eh/WE\'o","+YGl%a","+t`73QLGFtdPCA";"+RrNENMOT-$LJ!q_4e@","+mZa1\\-XS","+_nYof\\/]cL\'\\";"+d7f@25+p2V";"+58kTiS41hn\'@pE";"+d@`R;6\'_g3:\'+0A<.>k","+mXrg9t5KB?Rp$iM-D@^j-()LG-DT","+f%:\\!t`Zs";"+5u*69Pa51","+ZdaiiWQDTY-5o\"O";"+5F6stf*G\"cSZ\"4l6X";"+Zh$ZRmDh","+5n5;#L.ZBE-A","+1Li^Y-)\'D<:L@+:\'@DjCA-H]L-!Op-_Q8OZ1+MdC\'^=rCmf=tHI1q3";"+R\\%hLf.969m_\'nMt<I";"+\'@f)Sm]n50RheAN5J","+Z[V^NSd>+*L.3";"+5upBnt`7F";"+63/8";"+R-.!d6b\"su-W","+F+Pf.&C=oPSc\'Vi","+t5KXLZ4gt&I^3nRdQ","+4:id[5n5OnP#O";"+LG4e(63bRY\'=r","+R9Z<$L.c";"+UJ";"+PC7V*&e:fAfsro?R%";"+t;8;iJUm7I4qK#2t*/";"+ZhWOFPa_)?PaaD)t]sOT-D0NDt_/U)","+->_8?LGc?","+4U!0C\'Ru:7RKTRu","+m0P$mPU_+u6eN;7","++ZLp6";"+5+>%K&C?;cY^B?c-A","+5\"*KSL!S2o","+58CERmmG%T";"+Z[V^NSd>h>\'<oWuL.3","+I7T*SMANU^MaUpRJr4!";"+4LpAoSd^^";"+6\'`_tPCXPH";"+5n(PG->jXgSdXD[S<";"+$J","+t1_8;","+5EF\'f\'^R","+5+p(X-XLBeWF9)7R#H2","+-)N;Ad6kK","+5n5OnP#O","+5+ruG6Q7-dZp<Tkf5i","+UF*CMJ[";"+++(,X:S^O!6NFjr5n5;#t`K\\l-()LG-D`p&:L9/4-X*o#-I\\Ztt]uiN18R?`W(ooSP9TBG";"+t`q^pPa/";"+-);q_Pr;[aR[-^+&eM";"+Z[GV,PbB,O\'^ta3PCIAjR`";"+d^n`ot`?PH-X\';IPnaa\\\'@tPK-MZ","+mZa1%R`","+4Aj\'gLt","+dO,tgSdUGe\';UH","+6L-gp-W";"+YGl%a-XLHq-Z9f","+YGBAOS4UHEtUdm3PCX^Z<.>k";"+dqce/-XLBT-X&iE-A","+4U!0C\'60N8\'n";"+t.!rhPPSoJY7E[&tP","+5F6-+t5Kp_\'qa:%LGF+!";"+Rjq(ZdIZrQFtD]V","+P:44(L9";"+YGl%!-s$\'";"+YGl%!-s$PD","+f!-)J+EecZFH+lYd\'=","+4:id[FS$Cdt_/%u\'^R";"+YGB=7PCI4_5F6(";"+\'73XdmDa3;PAl<iS@";"+4W\'N`<]FQ#\'^R","+-1;GPF+[)Xms4[oRrq","+J-gn>JrV9D&eo5^MR@","+PCI5_-X!h";"+5u*q]S[j6rtUYaMP:]lH->jo.<.>k","+4:id[f(Hs.-A";"+4C_aN\'@DX";"+ZiBEq-DT","+5n5OnPe5].6NAWQ-W";"+4R`!)-X\',lmDj`","+MWr5<R$rV4Y^d*b-XD","+dI\\d@6m","+","+d=tg>4:id[","+4a&Q?f1gJ;5nRp.dn";"+YMmoV","+5+p(X-XS";"+5QBOnRj=;3\'7G)\"\'73\'","++EVit-i$]%t]%lj\'@s";"+U+2aa","+Z4JP7Pg","+ZYLZ]\'=b(GWQ?$","+ZhWO16N]PC6H^6";"+&PF9%-f/%>6#`;i4[";"+S[AD,\'j","+d7YrSSdX%","+4:id[d7Bs.";"+dO,tgSd<#nR-9l1SdID7t;(m8Scb(b<)_nF";"+t1nMo\'=o7";"+FX";"+4:id[f]/L-L9";"+I7C]RI^M26&eP\'";"+Zda]LL.ZA","+ZYLZ]\'=bS]PC<krt`ST";"+tD&2U5i\"\\uI,$Z,Mt";"+4:)jiL!(BbP[","+6-Uk\'L.DG8MVSQ<R%","+6NQ-^I`)OURF\"Kj-Vf";"+-)N;AY!:J2-XD","+t5<Jb";"+Z[V^NSd>N!-mUMl","+6\"0&dm_c=*&R\\\"B";"+d7B=q6Baph-X\'2ELCmE,tTdMHI<_H_";"+4Aj\'C6b\"%?->jEl","+&^MV%-D7!95f?uq&Q";"+m>dpnPC?ket.4&e-XD","+\'A8>3S>@SKIGf96Z`B";"+FF(WaR8jcO<%\\\"H->h","+dbh^cFK2B%6u0r4M=q","+4:id[","+4:id[4UoAoSpcq,","+-)&:H-ZO9d+lJTrte";"+6H^WlL.2Gu\'OOnc";"+&eQmWMUl\"fRlUa3","+4AnND\';b","+5Q*MR\'@>n(t`mE","+4\'ULOPa\"7]d7r]r","+S[W5pS4d","+PC<nG-0al(","+5dpGpY<C:9LM*LJ";"+M!@of+Ql3f4bA7s&;A";"+6b\"%J\'\\","+58CER";"+ZDiU%S)Q]Kt*qb749I";"+ZhWOS-X\'c?Sh+","+PH[&WSZPE)69&,B","+M<i>@Is1l\"4#D$eM&$","+Ff","+5\"pqi6$c>#Sht];SdBM?","+M7&?*L&ZjqFr!TAFX";"+WQ`mpt.B`^La:2nYr";"+1f","+\'q0E";"+4LpA&Pa_eb";"+Sh9YT";"+d@j>2-X!0";"+RS+JU";"+d^$\"a6\'_n&","+4LLs4Mr";"+mX0g\"Fk+1b+KI;t","+S8b;J";"+d@(KjL*(","+dCYHB4L<fMZma`*f=lMJ5gqQ%<%]#2JtmG*";"+PHk.S6P&=b6j&o%dn","+FHA@CZgJ4Zts\'f0";"+5Xto(dRNqP6-aZK6j9","+1BMfn","+f%:P*LO[AX-Xq","+ZgJIOFH%b\"t%]";"+-]fGCJRV>Y&CK;GJ4";"+ZDN51M^<?:dNi,MZXf";"+dkV@8f%:\\!-XS","+S/^p\\Mr","+4AnN>t]uk(";"+d7lGn->uE#te";"+t`molPaN";"+SgW$;LPDrl-I+[m-DXtuSd2Jot1GGmS/ICHSpcq,-M.#SS<";"+1Li^Y-)\'D<:L@+:\'@DjCA-H]L-!Op-_Q8OZ1+MdC\'^=rCmf=tHI1q:U-)\'D<:L@+:\'@DjCAdec.&b9EG1cMjC2Ga7iI1)U\\6\\/;o\'@I\"+S[WMKP9TXTS_!\'KST)_`U$bMK-)\'D<1)";"+\\8q!C-Z9j","+ZgJIOZi974";"+f1e-","+5nZoN-XL2g-mUMU";"+4Cn=;->jo.:S^pC6P&b36m","+Z)guCdI%/A\'WB*<fP","+\\8qRi","+d@`RG6eX);-Z\"","+t(bO9&N)&\\W+_&0&j";"+:f";"+6PM@E-D9H8Lt","+Z0$-","+dI\\>,6m","+5nZo/Zc<!";"+U+?PB";"+-%G/Et@<cVRlK+?5m7","+t1nIj6N*";"+W\\Fq]-`V&N-]mk/tb";"+d=tag6m","+54Qe[PN>`r5\")Z^";"+\'??]E","+6P&6nI^d$8SfWRuIP";"+d7Bs.","+Z/U2]ts\'\\c:\'C=?-X![f6Hf5bPU39C<a","+\'P&@M+rA@=YRuclY?\"";"+t1nIu->j\"","+d799gt`Zs";"+Y;0ti\'^R";"+ID+gjMMCR04A:k6","+FPmL4WY@0G5n`EI5V";"+ZdO5C","+dCYH`5cG+DdC9.BdOgJ)_uE?+","+++(,X:S^O!6NFjrd^n`ot`?PH-X\';IP9]]","+d@`RG-]f;ft1/","+5n5,2-D@;[\'@U#ISdI].-It`BsX8q*-D@^j\'q(p5\'@Xi";"+-)\'BAS4d","+5n%kW6LC","+5n5OnPg";"+5upBs\'@IWHS[h","+mf-[(ZhWa";"+Zc<VP-X\'c?Sh+";"+t`O(QL.J","+\'??\"";"+1)","+WF>9a-1i!TF6Q$P-TP";"+-Z9DaR`";"+d7l5s-W","+5n5;#t`K\\l-X\';IPnaa\\\'@tPK-MZ";"+RS+VI","+Maf\'OS_N_E-fMk3";"+6eb<AShj";"+t`Oa)LGFtdPCA";"+6b%&-Sh+";"+Z(Nd@M?`L0Y!,%%J-;","+YGL\'.6\'_n&","+dRh*]PNpkT5c3h\"";"+5V","+Pk,fK6bu)ZJ#VUj\'@In4I108It`K^p6EBKK6\'A3EdaSVaLJ:4&","+4Wd(","+5[`3dYIL&&FbdrC\'Q";"+_u5<jMRLi#&O<Bk";"+\'Wfh7Ss[6$ZoegC+oe","+Z/%kVZ/%(k6SINiL.3";"+FEjg.d^$/\'MIqF\\";"+63Mp","+mXKFW6m","+mXrXTSd9DO","+fGoa*LM9q0\'7ogD","+f!@#A4Kp,Rm&[>*","+4CnA.PAXaFd7Bs.","+-mU:AIJ&73L.Z^)-]*5D6P&b36tH(CLGc?","+YGB=7PCI4_4Aj\'gLt","+\\8q/#\'\\","+t%>\\m";"+\'@\"","+d@`RG6eD";"+63Mjr-X!0";"+YJL\'N-XLB#PWsGMSh+";"+5+$";"+YAULr5\"*L\\+lE]9S@";"+Y,$>h-%o_2tb";"+FF(WaR8jcO<]c_O-W";"+JtmO_L^g%Zt&.e]t&=";"+dqc)#6-WO%P:3c?";"+dCYH`5cG/e_uE?+\\iZK\"m%=Z","+W+(\'5&<Wj?_uu^sJW\"";"+PW_X5&U&N<+rZ7MP4";"+d^$Q#\';1apte";"+4Csj%d:+Dk+rKrMt1h","+4L)s[PaAW<";"+fsZt(LC)O4d7m,]Z@","+5upB9L;.XCPCrkK","+Jr]=,Y@IsF6Lq,V4g";"+4Cn=;->jo.5upBkPCX$34L0@n6B\""}local function f(f)return J[f-16490]end for f,j in ipairs({{1;320};{1;267},{268,320}})do while j[1]<j[2]do J[j[1]],J[j[2]],j[1],j[2]=J[j[2]],J[j[1]],j[1]+1,j[2]-1 end end do local f={s=62;["6"]=50,v=41,r=29,u=6;E=40;d=37,m=39;Z=60,N=38;K=23,O=45;V=32,W=27,["/"]=49;["+"]=61,i=28;F=33,l=51;B=26;p=22,o=9,e=16;a=53,["7"]=34;t=2;X=47,Y=21;x=19;C=4;["3"]=0;Q=24;J=7;z=54;S=11;I=3;q=56,A=5;R=18;y=31;j=35,["2"]=25,M=36;["4"]=42,P=57,L=20,g=48;h=58,T=8,n=1,H=46,b=30;["0"]=44;["8"]=63;k=55;U=43,D=52,G=12;w=17,["1"]=10;["5"]=14;["9"]=13;f=59,c=15}local j=string.sub local k=type local x=string.len local g=table.concat local F={b=8,[";"]=70,["<"]=14,T=74;e=63,[":"]=10;F=28,Q=2,["0"]=77,h=80;l=6;M=16,n=57;[","]=73,["["]=81;V=45;i=52;C=65,["%"]=48;t=33;["="]=41;I=15;["-"]=32,U=12,O=67,["+"]=29;["\'"]=35;A=11;p=79,["*"]=43;["\""]=56,["8"]=55;k=64;["^"]=42;["9"]=60;["$"]=3;K=4,J=18,["2"]=58;B=61;S=31;D=49;Y=25;N=62,L=34,[">"]=50;f=24;P=36;["4"]=27,s=47;["&"]=17,["."]=71;["#"]=59,a=66;["@"]=69;["`"]=75;G=72,["("]=76;E=1;R=38,["3"]=9,["7"]=68,q=40;["!"]=44,u=83;j=84,X=51,r=5;["/"]=53,Z=22,W=39;[")"]=78,c=82,["\\"]=30;["1"]=19,d=26,["?"]=13,m=23,H=7;["6"]=37;_=20,g=54,["5"]=21;o=0;["]"]=46}local G=J local M=math.floor local C=table.insert local p=string.char for J=1,#G,1 do local I=G[J]if k(I)=="string"then local k=j(I,1,1)if k==")"then I=j(I,2)local k=x(I)local F={}local h=1 local E=0 local D=0 while h<=k do local J=j(I,h,h)local x=f[J]if x then E=E+x*(64^((3-D)))D=D+1 if D==4 then D=0 local J=M(E/65536)local f=M((E%65536)/256)local j=E%256 C(F,p(J,f,j))E=0 end elseif J=="="then C(F,p(M(E/65536)))if h>=k or j(I,h+1,h+1)~="="then C(F,p(M((E%65536)/256)))end break end h=h+1 end G[J]=g(F)elseif k=="+"then I=j(I,2)local f=x(I)local k={}local h=1 while h<=f do local J=(f-h)+1 local x=J>=5 and 5 or J local g=0 local G=x>1 for J=0,4,1 do local f if J<x then local k=j(I,h+J,h+J)f=F[k]if not f then G=false break end else f=84 end g=g*85+f end if G then local J=M(g/16777216)%256 local f=M(g/65536)%256 local j=M(g/256)%256 local F=g%256 if x==5 then C(k,p(J,f,j,F))elseif x==4 then C(k,p(J,f,j))elseif x==3 then C(k,p(J,f))elseif x==2 then C(k,p(J))end end h=h+x end G[J]=g(k)end end end end return(function(F,k,G,J,x,M,g,Q,c,p,E,q,I,y,R,D,r,C,v,Z,h,H,O,j,L)v,j,h,H,E,Q,L,p,Z,D,I,R,O,r,C,y,q,c=function(J,f)local k=E(f)local x=function(x,g,F,G,M,C,p,I,h)return j(J,{x;g;F,G;M;C;p,I;h},f,k)end return x end,function(j,x,g,F)local cW={}local JW,i,n,z,EW,u,hW,s,fW,FW,N,d,kW,V,U,P,MW,E,A,Y,M,D,K,W,gW,T,B,jW,e,b,S,h,l,w,IW,a,GW,DW,ZW,t,CW,p,pW,xW,X,o,m,Z while j do if 8389120>j then if 4424327>j then if j<1765173 then if 724501>j then if j>482062 then if j>629011 then if 690196>j then if j<652563 then j,M=J[f(16635)],{}elseif j<673556 then M,j={},J[f(16541)]else cW[42],cW[21],U,cW[75],cW[49],cW[9]=182,156,f(16536),69,198,244 Y=I()MW,cW[62],cW[29],z,cW[30],cW[1],i,cW[38],cW[27],cW[52]=9,70,65,255,76,3,143,93,55,162 C[Y]=M o,cW[44],JW,cW[24],cW[71],cW[77]=128,188,155,103,15,66 M=J[U]cW[15],cW[65],cW[16],cW[76],cW[8],U,cW[69],cW[34],cW[70],cW[17],gW=234,108,188,57,253,f(16560),109,112,0,189,125 j=M[U]U=I()cW[80],X,t,EW,cW[39],K,cW[56],cW[43],cW[59],d,T,cW[20],kW,FW=178,141,223,32,89,f(16561),170,187,173,189,f(16503),130,106,71 C[U]=j u,cW[81],cW[60],a,cW[68],cW[18],cW[41],cW[23],s,cW[46],pW,xW,cW[67],cW[5],cW[82]=f(16536),160,189,209,26,171,79,210,220,174,81,56,124,29,168 M=J[u]B,jW,cW[63],cW[31]=f(16581),105,81,89 V=I()DW,cW[7],CW,u,b,cW[35],cW[61],cW[51],cW[4],cW[50],A,cW[2],cW[33],P,m,cW[55],cW[45],fW,IW,cW[72],cW[53],cW[40],cW[79],n,hW,cW[84],cW[25],N,cW[13],l,cW[32],cW[26]=51,237,22,f(16505),f(16668),99,43,171,25,214,93978595733734,7,127,183,238,143,161,97,39,6,160,74,189,173,57,2,111,231,216,234,94,103 j=M[u]cW[66],W,cW[58],cW[78],cW[47]=108,f(16568),185,80,144 u=I()S=192 C[u]=j cW[12],cW[64],cW[22],cW[11]=206,73,134,216 j=O(14787524,{})cW[14],cW[74],w=218,36,{W;A}A,cW[48],cW[19],cW[10],cW[54],cW[3],GW,W,cW[28],cW[73],cW[37],cW[57]={},141,139,192,232,31,25,f(16575),32,8,105,178 C[V]=j cW[6],cW[36]=237,110 ZW={z;l,a;s,S,o;m;N,d;P,n;X,i;t,JW;fW;jW;kW,xW;gW;FW;GW;MW;CW,pW;IW,hW,EW;DW,cW[1],cW[2];cW[3];cW[4],cW[5],cW[6],cW[7],cW[8],cW[9],cW[10];cW[11],cW[12],cW[13],cW[14];cW[15];cW[16],cW[17],cW[18],cW[19];cW[20],cW[21],cW[22],cW[23];cW[24],cW[25];cW[26];cW[27],cW[28];cW[29];cW[30];cW[31],cW[32];cW[33];cW[34];cW[35],cW[36],cW[37];cW[38],cW[39],cW[40],cW[41];cW[42];cW[43];cW[44];cW[45],cW[46];cW[47];cW[48],cW[49],cW[50];cW[51],cW[52];cW[53],cW[54],cW[55],cW[56];cW[57];cW[58];cW[59],cW[60];cW[61],cW[62],cW[63],cW[64],cW[65],cW[66],cW[67],cW[68];cW[69],cW[70];cW[71],cW[72],cW[73],cW[74],cW[75];cW[76],cW[77];cW[78];cW[79];cW[80],cW[81];cW[82]}cW[37],cW[59],cW[63],z,kW,o,cW[26],cW[83],cW[10],cW[50],cW[57],cW[27],EW,S,cW[40],cW[66],DW,cW[28],cW[48],cW[23],cW[29],GW=222,220,141,f(16666),244,f(16757),248,30,67,99,37,210,148,f(16734),201,231,147,132,4,251,141,210 s,cW[3],cW[65],cW[81],cW[55],cW[47],cW[41],cW[12],cW[7],cW[34],cW[69],l,a={S;o},146,235,39,6,8,63,75,112,232,134,144,f(16653)M,cW[58],cW[51],d,cW[46],cW[30],m={[B]=b,[K]=w;[W]=A;[T]=ZW,[z]=l;[a]=s},52,56,116,30,222,119 A,fW,cW[45],cW[21],cW[44],cW[78],l,jW,cW[1],cW[33],cW[60],cW[76],n,cW[8],cW[79],cW[77],o,JW,cW[62],cW[38],cW[75],cW[73],cW[14],X,cW[20],cW[67],FW,cW[11],cW[82],z,T,cW[19],cW[72],IW,b,cW[64],N,cW[22],cW[71],cW[4],cW[80],P,cW[70],cW[42]=f(16531),238,19,31,47,95,66,242,134,171,195,190,8,126,36,47,53,168,219,194,166,165,39,0,24,242,206,85,28,10765288803,1.1432693441784e+014,30,154,188,f(16581),236,123,243,139,108,58,16,252,62 W,i,t,cW[31],cW[43],cW[32],cW[15],w,cW[25],gW,cW[52],cW[74],a,cW[61],cW[17],CW,K,cW[53],cW[68],xW,s,cW[18]={A;T},30,26,161,32,170,55,f(16561),242,133,60,184,69,199,41,252,f(16758),49,134,197,76,10 A,ZW,cW[49],hW,cW[6],cW[24],cW[56],pW,cW[5],cW[54]=f(16575),f(16761),6,184,114,161,82,229,100,4 T,cW[9],cW[35],cW[39],cW[2],MW,S,cW[13]={ZW;z},72,237,202,148,142,79,35 ZW,cW[16],cW[36]=f(16503),121,210 z={l;a,s,S;o,m,N,d;P,n;X;i,t,JW,fW;jW,kW;xW;gW;FW;GW,MW;CW;pW;IW,hW,EW,DW;cW[1],cW[2],cW[3];cW[4],cW[5],cW[6],cW[7],cW[8],cW[9];cW[10];cW[11];cW[12];cW[13];cW[14];cW[15];cW[16];cW[17],cW[18];cW[19],cW[20],cW[21],cW[22];cW[23],cW[24],cW[25],cW[26],cW[27];cW[28];cW[29];cW[30];cW[31];cW[32],cW[33],cW[34];cW[35];cW[36];cW[37],cW[38],cW[39],cW[40];cW[41];cW[42],cW[43],cW[44];cW[45];cW[46],cW[47],cW[48];cW[49];cW[50];cW[51],cW[52];cW[53],cW[54],cW[55],cW[56],cW[57];cW[58];cW[59],cW[60],cW[61],cW[62],cW[63];cW[64];cW[65],cW[66];cW[67];cW[68],cW[69],cW[70];cW[71],cW[72];cW[73];cW[74];cW[75];cW[76],cW[77],cW[78],cW[79],cW[80];cW[81];cW[82];cW[83];cW[84]}cW[3],cW[82],cW[67],cW[77],cW[16],cW[66],cW[41],cW[44],cW[46],cW[38],m,FW,cW[47],cW[75],cW[9],cW[65],cW[42],cW[55],o,cW[17],cW[76],cW[72],cW[5],cW[20],cW[32],cW[43],l,cW[29],cW[31],cW[56],cW[59],cW[69],a,N=63,190,80,73,222,69,92,68,191,99,f(16662),60,166,4,233,85,86,164,f(16763),238,24,4,3,167,72,79,f(16666),59,69,236,190,96,35,f(16523)S,cW[34],s,cW[24],xW,cW[70],cW[2],cW[12],cW[40]={o,m;N},82,f(16653),130,109,30,63,252,82 B,cW[19],cW[26],cW[7],N={[b]=K;[w]=W,[A]=T,[ZW]=z,[l]=a,[s]=S},161,155,25,140 ZW,cW[71],w,cW[45],o,K,W,cW[23],cW[4],cW[50],cW[68],EW,m,cW[63],cW[49],cW[84],cW[36],cW[13],cW[58],cW[8],fW,cW[25],cW[6],T=94073499984480,105,f(16550),188,216,f(16581),f(16561),152,11,129,96,35,220,47,144,164,124,212,150,233,195,214,29,f(16806)A,hW,cW[14],GW,cW[60],cW[33],cW[54],l,cW[79],cW[39],DW,cW[15],cW[30],cW[1],z,JW,cW[61],P,t,cW[51],cW[35],cW[21],cW[28],cW[81],cW[10],cW[74],cW[73]={T;ZW},85,202,121,165,93,166,10780708770,70,109,61,220,36,36,f(16597),131,161,235,137,218,3,183,123,185,225,26,11 ZW,cW[37],s,gW,jW,i,n,cW[53],T,cW[64],MW,a,kW,cW[78],IW,CW,cW[80],cW[27],d,S,cW[57],cW[18],cW[62],cW[11],pW={z;l},120,238,110,151,169,185,215,f(16575),66,123,251,157,61,26,21,84,99,146,213,139,176,185,248,21 z,cW[48],cW[52],cW[22],X,cW[83]=f(16503),161,218,134,179,188 l={a;s,S,o;m;N;d,P;n;X,i;t;JW;fW,jW,kW,xW,gW;FW,GW;MW,CW,pW;IW;hW;EW;DW;cW[1];cW[2],cW[3];cW[4];cW[5],cW[6],cW[7];cW[8];cW[9],cW[10];cW[11],cW[12],cW[13],cW[14],cW[15],cW[16],cW[17],cW[18];cW[19];cW[20];cW[21],cW[22],cW[23];cW[24];cW[25],cW[26],cW[27];cW[28];cW[29],cW[30],cW[31],cW[32];cW[33],cW[34],cW[35],cW[36],cW[37],cW[38],cW[39];cW[40];cW[41];cW[42],cW[43];cW[44];cW[45];cW[46];cW[47];cW[48];cW[49];cW[50];cW[51],cW[52];cW[53];cW[54];cW[55],cW[56],cW[57],cW[58],cW[59],cW[60];cW[61],cW[62],cW[63],cW[64];cW[65];cW[66];cW[67],cW[68],cW[69];cW[70];cW[71],cW[72];cW[73],cW[74];cW[75];cW[76],cW[77],cW[78];cW[79];cW[80],cW[81];cW[82];cW[83];cW[84]}s,S,a,N,m=140,f(16653),f(16666),f(16774),f(16593)o={m;N}b={[K]=w;[W]=A;[T]=ZW,[z]=l;[a]=s;[S]=o}K=I()j={M;B;b}b=I()B=I()C[B]=j j=Q(8738059,{U;u,B})W=f(16689)C[b]=j w=f(16769)j=L(3055709,{D,Y,Z;h,e})C[K]=j M=J[w]w=f(16627)j=M[w]w=O(1252390,{K;b;U,V})M=j(w)w=J[W]M,j=w,w and 6716621 or 16402933 end else if j<705557 then u,B,U,W=f(16771),f(16658),D,7 M=J[u]u=f(16640)j=M[u]V=J[B]B=f(16646)u=V[B]B=p[U]w=U*W K=E+w w=256 b=K%w V={u(B,b)}M=j(k(V))h[U]=M U,j=nil,6042808 elseif 708373>j then M,j=E,h j=12466557 else W=#V j,A=301577,100 w=W>A b=w end end else if j<579601 then if j<493070 then K,B,W=j,j,f(16512)w=J[W]j,b=w and 16720895 or 3903095,w elseif 502543>j then Y=nil u=c(u)j,E=14930376,nil elseif j<541712 then E,M=f(16533),f(16618)j=J[M]p=J[E]h=C[g[1]]E={p(h)}M=j(k(E))j,M=J[f(16617)],{}else M,j=D,Z j=1113122 end else if 593425>j then j=1 M={j}j=J[f(16723)]elseif j<614162 then j=C[g[1]]M,h=f(16665),f(16773)E=J[h]h=f(16638)p=E[h]D=C[g[2]]h=f(16721)E=p(h,D)j[M]=E j,M=J[f(16801)],{}else h=f(16773)j=C[g[1]]M=f(16665)E=J[h]h=f(16638)p=E[h]D=C[g[2]]h=f(16721)E=p(h,D)j[M]=E M,j={},J[f(16649)]end end end else if j>309257 then if j<441869 then if j<322825 then u,D,U=f(16795),f(16544),f(16657)E=J[D]Y={U;u}U={E(Y)}Z,j,e,D=U[2],8398080,U[3],U[1]elseif j<366091 then j=M and 7674090 or 15715296 elseif 420620>j then Y=f(16624)e=J[Y]D,Z=e,j j=e and 13419418 or 7951603 else j=M and 16314866 or 9866541 end else if 450317>j then p=I()j=C[g[1]]M=j()C[p]=M M=f(16689)j=J[M]j=j and 14624191 or 16226288 elseif j<466189 then U,j=V,B j=477710 else e,j=U,u j=5529769 end end else if j<228358 then if j<69121 then K,j,B=f(16618),8284925,f(16559)V=J[B]b=J[K]B=V(b,D)elseif j<104450 then M,j={},J[f(16525)]elseif 172548>j then A,B=f(16533),V W=J[A]A=W(b)w=A==E K,j=w,w and 14816197 or 1435691 else h,j=f(16650),16681982 E=C[g[2]]h,D=E[h],f(16803)h=h(E,D)p=h end else if 235783>j then u=f(16766)U=p[u]Y=#U U=100 e=Y>U D,j=e,3179617 elseif j<269576 then Y,W,u=f(16540),36,13 e=J[Y]U,D,Y,o=9,f(16742),f(16539),230 Z=e[Y]V,b,Y=16,40,8 e=Z(Y,U,u)Z,u,B,l,a=f(16495),f(16540),24,255,255 U=J[u]s,u=144,f(16539)Y=U[u]u,T=14,77 U=Y(u,V,B)K,z,B,w,Y=58,52,f(16540),25,f(16647)V=J[B]B,d=f(16539),68 u=V[B]A,B=46,36 V=u(B,b,K)K,u=f(16540),f(16549)b=J[K]K=f(16539)B=b[K]K=22 b=B(K,w,W)W,B,ZW=f(16540),f(16537),25 w=J[W]W=f(16539)K=w[W]W=255 w=K(W,A,T)K,T=f(16800),f(16540)A=J[T]T=f(16539)W=A[T]S,T=165,200 A=W(T,ZW,z)z,W=f(16540),f(16615)ZW=J[z]z=f(16539)T=ZW[z]z=255 ZW=T(z,l,a)a=f(16540)l=J[a]m,a,T=118,f(16539),f(16571)z=l[a]a=138 l=z(a,s,S)z,S=f(16641),f(16540)s=J[S]S=f(16539)a=s[S]S=0 s=a(S,o,m)m=f(16540)o=J[m]m,N,a=f(16539),51,f(16586)S=o[m]m=255 o=S(m,N,d)E={[D]=e,[Z]=U,[Y]=V,[u]=b;[B]=w;[K]=A,[W]=ZW;[T]=l,[z]=s;[a]=o}Y=f(16730)D=I()C[D]=E B,K=f(16694),f(16572)E=O(12365178,{})U=f(16657)e=J[Y]Y=f(16638)Z=e[Y]Y=f(16660)e=Z(Y)Y=f(16581)Z=I()C[Z]=e e=C[Z]e[Y]=U Y,X,U=f(16747),f(16647),72195>11169109 e=C[Z]e[Y]=U e=C[Z]w,Y=0,f(16584)V=J[B]B=f(16584)u=V[B]V=f(16690)U=u[V]e[Y]=U Y=f(16755)e=C[Z]B,U=12,1000000 e[Y]=U e=C[Z]U,Y=10391870~=8099064,f(16611)e[Y]=U W,Y=0,f(16691)e=C[Z]U=p e[Y]=U gW,e=f(16537),36 Y=I()u=Q(7777005,{g[3],Y})C[Y]=e U,N=f(16559),f(16647)e=J[U]U=e(u)u=f(16684)U=J[u]u=f(16706)e=U[u]V=C[Y]u=V+B V=18 U=e(u,V)e=I()V,ZW=f(16730),16 C[e]=U u=J[V]V=f(16638)U=u[V]V,d=f(16498),f(16647)u=U(V)U=I()C[U]=u u=C[U]z,V,B=-4,f(16581),f(16529)u[V]=B V=f(16621)u=C[U]b=J[K]K=f(16638)B=b[K]K=.5 b=B(K,w)K=f(16644)u[V]=b w=72 u=C[U]V=f(16686)b=J[K]K=f(16604)B=b[K]K=320 b=B(K,w)K=f(16644)u[V]=b u=C[U]b=J[K]S,V,K,w=f(16495),f(16718),f(16638),0 B=b[K]K=.5 T=C[e]A=T-ZW b=B(K,w,W,A)u[V]=b T,B,V=-4,1,f(16781)u=C[U]u[V]=B B=1 u=C[U]V,A=f(16546),.96 u[V]=B B,l=0,f(16798)u=C[U]V=f(16538)u[V]=B K,V,ZW=f(16710),f(16691),1 u=C[U]B=C[Z]u[V]=B B=f(16730)V=J[B]JW,B=0,f(16638)u=V[B]B=f(16532)V=u(B)u=I()B=f(16691)C[u]=V V=C[u]b=C[U]V[B]=b B=O(15781346,{})V=I()C[V]=B B=C[V]b=B()B=I()C[B]=b b=C[u]W=C[B]w=W*A b[K]=w w=f(16730)K=J[w]A,w=f(16644),f(16638)b=K[w]w=f(16804)K=b(w)b,w=f(16581),f(16628)K[b]=w b=f(16686)W=J[A]A=f(16638)w=W[A]A=1 W=w(A,T,ZW,z)T=2 K[b]=W A=f(16644)W=J[A]A=f(16604)w=W[A]b,A=f(16718),2 W=w(A,T)K[b]=W W=C[D]b,A=f(16557),f(16495)w=W[A]T=f(16782)K[b]=w w,b,W=0,f(16538),f(16730)K[b]=w w,b=4563084~=6089402,f(16634)K[b]=w w=C[U]m,b=f(16742),f(16691)K[b]=w w=J[W]W=f(16638)b=w[W]W=f(16753)w=b(W,K)ZW=12 A=J[T]b,T=f(16667),f(16638)W=A[T]T=0 A=W(T,ZW)W=f(16730)w[b]=A w=J[W]fW,W=f(16798),f(16638)b=w[W]W=f(16809)w=b(W)b=f(16643)W,T=135,f(16574)w[b]=W A=J[T]T,b,o=f(16638),f(16701),f(16742)W=A[T]z=J[l]l=f(16638)ZW=z[l]l=0 s=C[D]a=s[S]z=ZW(l,a)a=f(16798)l=J[a]a=f(16638)ZW=l[a]a=.65 S=C[D]s=S[o]l=ZW(a,s)s=f(16798)a=J[s]s=f(16638)ZW=a[s]o=C[D]S=o[m]s=1 a={ZW(s,S)}T={z;l;k(a)}l=255 A=W(T)W=K w[b]=A b,A,P=f(16691),f(16730),f(16537)w[b]=W W=J[A]A=f(16638)b=W[A]A,ZW=f(16639),f(16540)W=b(A)b=f(16701)T=J[ZW]z,ZW=255,f(16539)A=T[ZW]ZW=255 T=A(ZW,z,l)W[b]=T z,b,A=f(16694),f(16601),1.1 W[b]=A b,S,A=f(16609),f(16798),.25 W[b]=A b=f(16583)ZW=J[z]z=f(16583)T=ZW[z]n,ZW=f(16647),f(16582)A=T[ZW]W[b]=A b,A,T=f(16691),K,f(16730)W[b]=A A=J[T]T=f(16638)b=A[T]ZW,T,l=20,f(16809),f(16574)A=b(T)b=I()C[b]=A A=C[b]T=f(16643)A[T]=ZW A=C[b]T=f(16701)z=J[l]l=f(16638)ZW=z[l]s=J[S]S=f(16638)a=s[S]m=C[D]o=m[N]t,S=1,0 s=a(S,o)o=f(16798)S=J[o]o=f(16638)a=S[o]o=.43 N=C[D]m=N[d]S=a(o,m)m=f(16798)o=J[m]m=f(16638)a=o[m]d=C[D]N=d[P]m=.5 o=a(m,N)N=f(16798)m=J[N]N=f(16638)a=m[N]P=C[D]d=P[n]N=.57 m=a(N,d)d=f(16798)N=J[d]d=f(16638)a=N[d]n=C[D]d=1 P=n[X]N={a(d,P)}l={s,S;o;m,k(N)}z=ZW(l)ZW=W A[T]=z T=f(16691)A=C[b]A[T]=ZW ZW,o=f(16730),f(16786)T=J[ZW]ZW=f(16638)A=T[ZW]S,ZW=0,f(16804)T=A(ZW)A,ZW=f(16581),f(16659)xW=f(16800)T[A]=ZW a,A,l=0,f(16621),f(16572)z=J[l]s,l=0,f(16638)ZW=z[l]l=.5 z=ZW(l,a)l=f(16644)T[A]=z z=J[l]A,l=f(16718),f(16638)ZW=z[l]a,l=0,.5 z=ZW(l,a,s,S)s,S=0,1 T[A]=z a,l,A=-24,f(16644),f(16686)z=J[l]l,d=f(16638),1 ZW=z[l]l=1 z=ZW(l,a,s,S)T[A]=z A,s,l=f(16557),255,f(16540)z=J[l]l=f(16539)ZW=z[l]l,a=255,255 z=ZW(l,a,s)T[A]=z A,z,ZW=f(16781),f(16730),.88 T[A]=ZW ZW,A,a=0,f(16538),f(16741)T[A]=ZW ZW,A=K,f(16691)T[A]=ZW ZW=J[z]z=f(16638)A=ZW[z]z,m,N=f(16809),1,0 ZW=A(z,T)A=f(16609)l=J[a]a=f(16638)z=l[a]S=J[o]o=f(16638)s=S[o]o=0 S=s(o,m)m=f(16786)o=J[m]m=f(16638)s=o[m]m=.5 o=s(m,N)N=f(16786)m=J[N]N=f(16638)s=m[N]N=1 m={s(N,d)}P,a=0,{S,o;k(m)}l=z(a)s,S=f(16644),11 ZW[A]=l l=f(16730)z=J[l]l=f(16638)A=z[l]l=f(16804)z=A(l)l=f(16620)A=f(16581)z[A]=l a=J[s]s,m=f(16604),18 l=a[s]s=14 a=l(s,S)s,A=f(16644),f(16718)z[A]=a S,o=-28,0 a=J[s]s,N=f(16638),.5 l=a[s]A,s=f(16686),1 a=l(s,S,o,m)z[A]=a A,l=f(16781),1 z[A]=l l,a,s,MW,A,i=K,f(16730),f(16744),150,f(16691),16 z[A]=l l=J[a]a=f(16638)A=l[a]a=f(16804)l=A(a)A=I()C[A]=l l=C[A]a=f(16581)l[a]=s l=C[A]o=f(16572)S=J[o]a,o=f(16621),f(16638)s=S[o]o,m=.5,.5 S=s(o,m)o=f(16644)l[a]=S l=C[A]d,m,a=0,5,f(16718)S=J[o]o,n=f(16638),0 s=S[o]o=0 S=s(o,m,N,d)l[a]=S l=C[A]a,o=f(16686),f(16644)S=J[o]m,o=14,f(16604)s=S[o]o=14 S=s(o,m)l[a]=S a=f(16557)l=C[A]o=f(16537)S=C[D]s=S[o]l[a]=s l=C[A]s,a=.72,f(16781)l[a]=s a,s=f(16538),0 l=C[A]N=.5 l[a]=s s=z l=C[A]a=f(16691)l[a]=s s,o=f(16730),f(16782)a=J[s]s=f(16638)l=a[s]s=f(16753)S=C[A]a=l(s,S)S=J[o]o,l=f(16638),f(16667)s=S[o]m,o=0,1 S=s(o,m)d,s=.5,f(16730)a[l]=S S=f(16791)a=J[s]s=f(16638)l=a[s]s=f(16804)a=l(s)l=I()C[l]=a s=f(16581)a=C[l]a[s]=S a=C[l]m=f(16572)o=J[m]m=f(16638)S=o[m]s,m=f(16621),.5 o=S(m,N)a[s]=o s=f(16718)a=C[l]m=f(16644)o=J[m]m=f(16638)S=o[m]m,N=0,5 o=S(m,N,d,P)m=f(16644)a[s]=o s=f(16686)a=C[l]o=J[m]N,m=7,f(16604)S=o[m]m=7 o=S(m,N)a[s]=o a=C[l]o=C[D]m=f(16537)S=o[m]s=f(16557)a[s]=S S,s=0,f(16538)a=C[l]a[s]=S S=2 a=C[l]s=f(16789)a[s]=S s,P,S=f(16691),1,z a=C[l]a[s]=S S,m=f(16730),f(16782)s=J[S]S=f(16638)a=s[S]S=f(16753)o=C[l]s=a(S,o)a=f(16667)o=J[m]m=f(16638)S=o[m]N,d,m=0,0,1 o=S(m,N)S=f(16730)s[a]=o o=f(16783)s=J[S]S=f(16638)a=s[S]S,N=f(16596),f(16644)s=a(S)a=I()S=f(16581)C[a]=s s=C[a]s[S]=o S=f(16579)s=C[a]o=5053595<12138355 s[S]=o S=f(16718)s=C[a]m=J[N]N=f(16604)o=m[N]N=18 m=o(N,d)N=f(16644)s[S]=m GW,d,S=130,-80,f(16686)s=C[a]m=J[N]N=f(16638)o=m[N]N=1 m=o(N,d,P,n)d=f(16694)s[S]=m s=C[a]o,P,S=1,f(16694),f(16781)s[S]=o S=C[a]X=0 N=J[d]d=f(16773)m=N[d]N=f(16510)o=m[N]d=J[P]P=f(16654)N=d[P]d=f(16548)m=N[d]N=f(16615)s=E(S,o,m)S=f(16615)s=C[a]o=f(16507)s[S]=o S=f(16516)s=C[a]P=-60 m=C[D]o=m[N]s[S]=o d,o=f(16694),12 s=C[a]S=f(16592)s[S]=o s=C[a]S=f(16563)N=J[d]d=f(16563)m=N[d]N=f(16785)o=m[N]s[S]=o S,d=f(16616),f(16694)s=C[a]N=J[d]d=f(16616)m=N[d]N=f(16808)o=m[N]s[S]=o S=f(16691)s=C[a]o,d=z,f(16644)s[S]=o o=f(16730)S=J[o]o=f(16638)s=S[o]o=f(16596)S=s(o)m=f(16697)s=I()o=f(16581)C[s]=S S=C[s]S[o]=m S=C[s]N=J[d]n,o,d=0,f(16718),f(16638)m=N[d]d=1 N=m(d,P,n,X)S[o]=N P,o,d=18,f(16686),f(16644)S=C[s]N=J[d]d=f(16604)m=N[d]d=60 N=m(d,P)P,X=f(16694),0 S[o]=N o,n=f(16781),f(16694)S=C[s]m=1 S[o]=m o=C[s]d=J[P]P=f(16773)N=d[P]d=f(16530)m=N[d]P=J[n]n=f(16654)d=P[n]P=f(16497)N=d[P]S=E(o,m,N)S=C[s]o,m=f(16615),f(16528)S[o]=m o,d=f(16516),f(16571)S=C[s]N=C[D]m=N[d]S[o]=m m,o=10,f(16592)S=C[s]S[o]=m S=C[s]o,P=f(16563),f(16694)d=J[P]P=f(16563)N=d[P]d=f(16682)m=N[d]S[o]=m S=C[s]m,o=z,f(16691)S[o]=m m=f(16730)o=J[m]m=f(16638)S=o[m]P,m=f(16644),f(16596)o=S(m)N=f(16739)S=I()C[S]=o m=f(16581)o=C[S]o[m]=N m=f(16718)o=C[S]d=J[P]P=f(16604)N=d[P]n,P=31,32 d=N(P,n)o[m]=d m=f(16686)o=C[S]P=f(16644)d=J[P]P=f(16638)N=d[P]n,P=-46,1 d=N(P,n,X,i)o[m]=d X=f(16694)o=C[S]N,m=1,f(16781)o[m]=N n=f(16694)m=C[S]P=J[n]n=f(16773)d=P[n]P=f(16606)N=d[P]n=J[X]X=f(16654)P=n[X]n=f(16762)d=P[n]o=E(m,N,d)P,N,m=f(16571),f(16570),f(16615)o=C[S]o[m]=N m=f(16516)o=C[S]d=C[D]N=d[P]o[m]=N N=11 o=C[S]m,FW,n=f(16592),f(16540),f(16694)o[m]=N o=C[S]m=f(16563)P=J[n]n=f(16563)d=P[n]P,n=f(16785),f(16694)N=d[P]o[m]=N o=C[S]P=J[n]n,m=f(16616),f(16616)d=P[n]P=f(16808)N=d[P]o[m]=N o=C[S]m,N=f(16691),K o[m]=N N=f(16730)m=J[N]P,N=f(16644),f(16638)o=m[N]N,n=f(16804),-28 m=o(N)o,N=f(16581),f(16735)X=0 m[o]=N d=J[P]o,i,P=f(16686),3,f(16638)N=d[P]P=1 d=N(P,n,X,i)n=14 m[o]=d i,o,P,X=-11,f(16718),f(16644),1 d=J[P]P=f(16638)N=d[P]P=0 d=N(P,n,X,i)m[o]=d n,o,P=f(16782),f(16557),f(16549)d=C[D]N=d[P]d=f(16730)m[o]=N o,N=f(16538),0 m[o]=N N,o=13875112>6813904,f(16634)m[o]=N N,o=K,f(16691)m[o]=N i,X=0,0 N=J[d]d=f(16638)o=N[d]d=f(16753)N=o(d,m)P=J[n]o,n=f(16667),f(16638)d=P[n]n=1 P=d(n,X)N[o]=P d=f(16730)N=J[d]d=f(16638)o=N[d]d=f(16804)N=o(d)d=f(16581)o=I()C[o]=N P=f(16564)N=C[o]N[d]=P N=C[o]d,X=f(16686),f(16644)n=J[X]X=f(16638)P=n[X]X=.08 n=P(X,i,t,JW)N[d]=n N=C[o]X,d=f(16537),f(16557)n=C[D]P=n[X]N[d]=P N=C[o]P,X,d=0,f(16782),f(16538)N[d]=P N=C[o]d,P=f(16691),m N[d]=P i,P=0,f(16730)d=J[P]P=f(16638)N=d[P]n=C[o]P=f(16753)d=N(P,n)n=J[X]N,X=f(16667),f(16638)P=n[X]X=1 n=P(X,i)P=f(16730)d[N]=n d=J[P]P=f(16638)N=d[P]P=f(16809)d=N(P)N=I()C[N]=d P,i=f(16701),f(16574)d=C[N]X=J[i]i=f(16638)n=X[i]JW=J[fW]fW=f(16638)t=JW[fW]fW=0 kW=C[D]jW=kW[xW]JW=t(fW,jW)jW=f(16798)fW=J[jW]jW=f(16638)t=fW[jW]jW=.85 xW=C[D]kW=xW[gW]fW=t(jW,kW)kW=f(16798)jW=J[kW]kW=f(16638)t=jW[kW]gW=J[FW]kW,FW=1,f(16539)xW=gW[FW]FW=255 gW={xW(FW,GW,MW)}jW={t(kW,k(gW))}t,i=f(16555),{JW;fW;k(jW)}X=n(i)d[P]=X d=C[N]n=C[o]P=f(16691)d[P]=n d=C[g[4]]n=C[U]i=J[t]t,kW=f(16638),f(16694)X=i[t]jW=J[kW]t,kW=.32,f(16587)fW=jW[kW]jW=f(16676)JW=fW[jW]xW=f(16694)kW=J[xW]xW=f(16599)jW=kW[xW]kW,P=f(16805),f(16700)fW=jW[kW]i=X(t,JW,fW)jW,t=f(16644),f(16718)fW=J[jW]xW,kW,jW,P=0,0,f(16638),d[P]JW=fW[jW]jW=.5 gW=C[e]fW=JW(jW,kW,xW,gW)jW,JW=0,f(16546)X={[t]=fW;[JW]=jW}t=f(16555)P=P(d,n,i,X)xW,kW,d=f(16694),f(16694),f(16492)d=P[d]d=d(P)d=C[g[4]]n=C[u]i=J[t]t=f(16638)X=i[t]jW=J[kW]kW,t,P=f(16587),.32,f(16700)fW=jW[kW]jW=f(16676)JW=fW[jW]kW=J[xW]xW=f(16599)jW=kW[xW]kW=f(16805)fW=jW[kW]P=d[P]i=X(t,JW,fW)t=f(16710)JW=C[B]X={[t]=JW}P=P(d,n,i,X)d=f(16492)d=P[d]n=I()d=d(P)P=I()d=2055743>6152380 C[P]=d kW,d,JW=f(16554),4189312<=2179651,f(16551)C[n]=d xW,i=f(16764),f(16738)X=J[i]i=f(16810)d=X[i]X=d()d=I()i=I()C[d]=X X={}C[i]=X t=J[JW]JW=f(16661)X=t[JW]JW=C[i]jW=C[g[5]]fW=jW[kW]kW=y(14547900,{P,d,b;n,A})xW=fW[xW]jW={xW(fW,kW)}t=X(JW,k(jW))JW=f(16513)t=J[JW]JW=f(16534)X=t[JW]j=X and 15394262 or 10632005 else j=K j,B=6149308,b end end end end else if j>1328680 then if j>1539374 then if j<1661746 then if 1580848>j then b,j,B=nil,12034415,nil elseif j<1627697 then e,Y,j=nil,nil,3906167 else Y,j=f(16653),578065 e=E[Y]D=e end else if 1689651>j then M,e=f(16591),f(16807)j=C[p]D,Z,M=f(16581),.45,j[M]h=E[D]M=M(j,h)M=f(16787)j=C[p]D,h,M=f(16501),f(16553),j[M]M=M(j,h,D,Z,e)Z=f(16705)D=J[Z]j=nil h=j j,M=D and 403468 or 13656993,D elseif 1698099>j then u,j,V=nil,5682349,nil else u,B=f(16559),f(16618)D=J[u]V=J[B]j=14821317 u=D(V,U)end end else if j>1469740 then if j<1508141 then j,b,B=4843156,nil,nil elseif j<1521710 then V=C[p]B,w,W,b,K,j=f(16787),1,f(16777),f(16698),f(16573),J[f(16521)]B=V[B]B=B(V,b,K,w,W)V=C[p]b,B=3.5,f(16511)B,M=V[B],{}B=B(V,b)else M,j={},J[f(16732)]end else if 1375785>j then j=C[g[1]]j=j and 2363464 or 8390400 elseif j<1414699 then A=f(16694)e=C[g[9]]W=f(16694)U=C[g[8]]B=f(16555)V=J[B]B=f(16638)u=V[B]B=.28 w=J[W]W,T=f(16587),1 K=w[W]w=f(16776)b=K[w]W=J[A]A=f(16599)w=W[A]A,Y,W=f(16684),f(16700),f(16805)K=w[W]V=u(B,b,K)B,w=f(16686),f(16644)K=J[w]w=f(16638)b=K[w]W=J[A]A=f(16590)w=W[A]A=0 W=w(D,A,T)T,w,A,Y,j=0,0,1,e[Y],15794658 K=b(W,w,A,T)u={[B]=K}Y=Y(e,U,V,u)e=f(16492)e=Y[e]e=e(Y)elseif 1426731>j then E=f(16715)p=J[E]M,j=p,p and 4448904 or 2266693 else W=C[g[2]]w=b==W K,j=w,14816197 end end end else if 1141026>j then if 1036319>j then if 782103>j then D=f(16769)M=J[D]D=f(16709)j=M[D]M=j(E,h)j=10527553 elseif 863514>j then j=D and 1411627 or 15794658 elseif 931356>j then b,u=f(16624),f(16559)j=J[u]B=J[b]b={j(B,U)}u=b[1]V,B=b[2],u j=u and 16470007 or 6149308 else j,e=b,B j=2129985 end else if j<1123106 then j=M and 3663984 or 9337629 elseif j<1134114 then M=f(16733)j=p[M]h,E=f(16633),j M=E[h]h=0 j=M<=h j=j and 581137 or 4094077 else u,K=f(16771),1 U=J[u]u=f(16699)D=U[u]w,b,u=60,f(16533),f(16543)B=J[b]b=B(h)V=#b b=f(16533)B=J[b]b=B(h)B=f(16728)B=b[B]B=B(b,K,w)w,K,b=f(16673),f(16526),f(16605)b=B[b]b=b(B,K,w)K=f(16533)B=J[K]K={B(Y)}U=D(u,V,b,k(K))u=f(16712)D=J[u]u=D(U)u=f(16618)D=J[u]j=D and 5558953 or 6790863 end end else if 1250086>j then if 1170211>j then U,D=not Y,e+D M=Z>=D M=U and M U=D>=Z U=Y and U M=U or M U=4979352 j=M and U M=16526841 j=j or M elseif j<1217572 then W=C[g[1]]j=9863469 w=b==W K=w elseif 1244709>j then U=f(16518)D=J[U]V=q(14212530,{})B={D(Z,V)}u=B[2]U=B[1]D=not U j=D and 14182321 or 4431495 else j=M and 6040248 or 4533898 end else if 1268006>j then j=C[g[1]]M=j()p=I()C[p]=M M=f(16689)j=J[M]j=j and 11527008 or 11964269 elseif 1300519>j then K,B,w,b,W=f(16573),f(16787),1,f(16547),f(16777)V=C[p]B=V[B]B=B(V,b,K,w,W)b=5 V=C[p]D,B=nil,f(16511)B=V[B]B=B(V,b)j=8378624 else j=13693858<=15457752 M={j}j=J[f(16631)]end end end end end else if j>3349606 then if 3941752>j then if j>3768946 then if 3878518>j then if j<3782771 then j=C[g[2]]M=j()p=f(16710)C[g[3]]=M j=C[g[4]]E=C[g[3]]j[p]=E j=15525850 elseif j<3791219 then Y,E,j=nil,nil,8398080 u=c(u)elseif 3825012>j then j=M and 4512905 or 6369474 else u=f(16771)U=J[u]u=f(16699)D=U[u]b,w,u=f(16533),60,f(16543)B=J[b]K=1 b=B(h)V=#b b=f(16533)B=J[b]b=B(h)B=f(16728)B=b[B]B=B(b,K,w)K,w,b=f(16526),f(16673),f(16605)b=B[b]b=b(B,K,w)K=f(16533)B=J[K]K={B(Y)}U=D(u,V,b,k(K))u=f(16712)D=J[u]u=D(U)u=f(16618)D=J[u]j=D and 1698867 or 14821317 end else if 3904631>j then V,j=b,K j=b and 4474504 or 8095479 elseif 3918711>j then D,Y=Z(h,D)j=D and 15055308 or 6287040 else e,D,Z=f(16777),f(16573),1 j=C[p]h,M=f(16780),f(16787)M=j[M]M=M(j,h,D,Z,e)M=f(16618)j=J[M]j=j and 10191671 or 11480415 end end else if j<3669104 then if j<3444585 then p=f(16689)M=J[p]j=M and 2388041 or 10597700 elseif j<3523435 then h=f(16715)E=J[h]Z=f(16517)D=J[Z]h=E(D)p=not h j,M=p and 437773 or 7040215,p elseif 3601006>j then j,M=J[f(16681)],{}else M,Y=f(16544),f(16653)j=J[M]e=E[Y]Y={j(e)}M,j,Z=Y[1],6313665,Y[3]e,D=M,Y[2]end else if j<3678320 then j=6914771 elseif 3720561>j then e,D,M,h=f(16771),f(16542),f(16533),f(16519)j=J[M]M=j(E)j=f(16605)j=M[j]j=j(M,h,D)E,M,D=nil,f(16605),f(16585)M,h=j[M],f(16637)M=M(j,h,D)h,D,j=f(16707),f(16678),f(16605)j=M[j]j=j(M,h,D)M,h=f(16615),j j=C[g[2]]Z=J[e]e,p=f(16699),nil D=Z[e]e=f(16663)Z=D(e,h)j[M]=Z h,M,j=nil,{},J[f(16651)]else h=f(16765)E=J[h]h=f(16594)p=E[h]j,M=2865751,p end end end else if j>4258177 then if 4378757>j then if 4300675>j then j=16071147 elseif 4342148>j then M,e=f(16615),h j=C[g[3]]j[M]=e j=5524136 else h,Z=p(E,h)j=h and 16038890 or 12137843 end else if j<4408966 then Y,M=f(16653),f(16544)j=J[M]e=E[Y]Y={j(e)}D,M,j=Y[2],Y[1],11841386 e,Z=M,Y[3]elseif j<4416135 then j,U=V,nil h,V=j,nil j,u,Y=5399205,nil,nil else V,j=b,K j=4474504 end end else if j<4153726 then if 4023162>j then h=f(16689)E=J[h]p,j,M=x,E and 10874188 or 1247782,E elseif j<4114045 then h=f(16684)M=J[h]h,e=f(16590),f(16633)j=M[h]Z=E[e]e=24 D=Z-e Z=320 h=D/Z Z,D=1,.74 M={j(h,D,Z)}j,M=J[f(16622)],{k(M)}elseif j<4138110 then j=M and 740374 or 9619750 else h,Z=f(16715),f(16517)E=J[h]D=J[Z]h=E(D)p=not h M,j=p,p and 3309157 or 2371656 end else if j<4202624 then D,Z=j,not E j,h=Z and 15108557 or 4455048,Z elseif j<4242305 then V=f(16575)u=Y[V]j,U=u and 14047149 or 16764928,u else W=100 w=#u K=w>W B,j=K,14078382 end end end end else if j<2498892 then if j>2264389 then if j<2367560 then if j<2305862 then j=M and 3508843 or 2392649 elseif j<2353223 then j=9565476>=5431462 M={j}j=J[f(16607)]elseif j<2362440 then j=7773421 W=C[g[1]]w=b==W K=w else j,M=J[f(16565)],{}end else if 2379848>j then E=f(16493)p=J[E]j,D=3309157,f(16517)h=J[D]E=p(h)M=E elseif 2390345>j then p,j=f(16689),10597700 M=J[p]p=M()E,M=nil,f(16695)p[M]=E else E=f(16765)p=J[E]M,j=p,p and 6014135 or 11192662 end end else if j<2084927 then if 1872441>j then D,M=f(16680),f(16559)j=J[M]h=J[D]D={j(h)}M,E=D[1],D[2]h=M j,M=h and 7703787 or 13072271,h elseif j<1935418 then A,B=f(16533),V W=J[A]A=W(b)w=A==E K,j=w,w and 10617156 or 2262085 elseif 1998652>j then M=f(16502)j=C[g[1]]M=j[M]M=M(j)j,M=J[f(16520)],{}else Y,V,M=f(16557),f(16586),2612304<14315957 C[g[4]]=M e=C[g[5]]u=C[g[6]]U=u[V]e[Y]=U j,Y=8914704,f(16516)e=C[g[3]]V=f(16586)u=C[g[6]]U=u[V]e[Y]=U Y=f(16516)e=C[g[2]]V=f(16540)u=J[V]B,V=130,f(16539)U=u[V]b,V=140,255 u=U(V,B,b)e[Y]=u e=C[g[7]]U,Y=11800425>15269330,f(16598)e[Y]=U Y=f(16557)e=C[g[8]]u=C[g[6]]V=f(16586)U=u[V]e[Y]=U end else if j<2136641 then j=V j=e and 7846127 or 1512494 elseif 2202691>j then j=1613873 else j=10617156 W=C[g[2]]w=b==W K=w end end end else if 3145824>j then if 2861143>j then if j<2606927 then Y,Z=f(16766),j e=p[Y]j,D=e and 2760276 or 8167161,e elseif j<2684497 then j,K,B=1283623,f(16618),f(16559)V=J[B]b=J[K]B=V(b,D)elseif j<2808405 then j,u=8167161,f(16766)U=p[u]Y=#U U=100 e=Y>U D=e else M,j={},J[f(16504)]end else if j<2960730 then j=M and 14775747 or 2345031 elseif j<3083870 then j,M=nil,f(16680)p=j j=J[M]j=j and 1831480 or 8972562 else M=f(16766)j=p[M]M={j}j=J[f(16636)]end end else if j>3252835 then if j<3304292 then M=f(16595)j=p[M]C[g[2]]=j j=9129239 elseif 3314021>j then j=M and 16311282 or 5860019 else e=f(16578)Z=E==e j,h=5873843,Z end else if j<3188321 then E,j=D,Z j=14815685 elseif 3201633>j then K,W=j,f(16737)w=J[W]b,j=w,w and 14000044 or 6915283 else M=f(16536)j=J[M]h=f(16703)h,E=j[h],14958537~=895516 p=C[g[2]]M={h(j,p,E)}j,M=J[f(16749)],{k(M)}end end end end end end else if j>6221246 then if j<7688938 then if 6886610>j then if 6371010>j then if j<6299840 then if 6233022>j then M=f(16502)j=C[g[1]]M=j[M]M=M(j)j=11425117 elseif 6261183>j then V=R(8700682,{})U=f(16518)D=J[U]B={D(Z,V)}u,U=B[2],B[1]D=not U j=D and 9609509 or 7386849 elseif 6283712>j then j,p=4686992<=15513050,f(16544)C[g[1]]=j M=J[p]j=4354693 D=C[g[2]]Z={M(D)}E,p,h=Z[2],Z[1],Z[3]else j=nil M={j}j=J[f(16580)]end else if 6313153>j then A=f(16533)W=J[A]B=V A=W(b)w=A==p j,K=w and 9863469 or 1193508,w elseif 6341569>j then Z,U=e(D,Z)j=Z and 8210683 or 14063534 else j,h,E=16379380,nil,nil end end else if 6630346>j then if j<6406083 then j=C[p]D=f(16581)h=E[D]Z,M=.45,f(16591)M,D,e=j[M],f(16501),f(16807)M=M(j,h)h=f(16553)j=C[p]M=f(16787)M=j[M]M=M(j,h,D,Z,e)j,Z=nil,f(16705)h=j D=J[Z]j,M=D and 16213999 or 1113122,D elseif j<6468805 then j=1 M={j}j=J[f(16576)]elseif 6521031>j then e,M=E,f(16615)j=C[g[2]]j[M]=e j=4480649 else M=f(16689)j=J[M]p=8092919<=2216516 M=j()j=f(16748)M[j]=p j=13062543 end else if 6753742>j then A=f(16689)W=J[A]A=W()W=f(16748)w=A[W]M,j=w,16402933 elseif 6824656>j then b,B,u,K,V=1,f(16573),f(16787),f(16777),f(16711)D=C[p]u=D[u]u=u(D,V,B,b,K)j,u=J[f(16778)],f(16511)D=C[p]V,u=5,D[u]u=u(D,V)M={}else j=C[g[2]]M,e=f(16615),E j[M]=e j=7792366 end end end else if j>7366624 then if j<7446499 then if j<7394785 then b,w,B,j,V,K=f(16775),f(16740),f(16775),11038033,f(16787),1 D=C[p]V=D[V]V=V(D,B,b,K,w)B=.65 D=C[p]V=f(16511)V=D[V]V=V(D,B)elseif j<7405282 then E,j,h=nil,8972562,nil else j=M and 4142206 or 4980376 end else if 7500772>j then JW,kW,xW=f(16551),f(16513),f(16764)t=J[JW]j,JW=11218263,f(16661)X=t[JW]JW=C[i]jW=J[kW]kW=f(16534)fW=jW[kW]jW,kW=f(16522),f(16733)jW=fW[jW]jW=jW(fW,kW)xW=jW[xW]kW=O(11165013,{P,V,B,u})fW={xW(jW,kW)}t=X(JW,k(fW))elseif j<7595239 then E,h,M=f(16770),f(16524),f(16536)j=J[M]M=f(16630)M=j[M]M=M(j,E)E=M M=f(16536)j=J[M]M=f(16630)M=j[M]M=M(j,h)h=I()C[h]=M M=f(16536)j=J[M]D,M=f(16677),f(16630)M,Z=j[M],f(16704)M=M(j,D)D=I()C[D]=M M=f(16536)j=J[M]e,M=f(16779),f(16630)M=j[M]M=M(j,Z)Z=I()C[Z]=M M=f(16536)j=J[M]U,M=f(16491),f(16630)M=j[M]M=M(j,e)e=I()C[e]=M Y=E[U]j,M=Y and 677396 or 9450272,Y else D=f(16769)M=J[D]D=f(16709)j=M[D]M=j(E,h)j=12976524 end end else if j>7068632 then if j<7167451 then T=1 e=C[g[9]]U=C[g[8]]Y,B,W=f(16700),f(16555),f(16694)V=J[B]B=f(16638)u=V[B]B=.28 w=J[W]W=f(16587)K=w[W]w,A=f(16776),f(16694)b=K[w]W=J[A]A=f(16599)w=W[A]W=f(16805)K=w[W]V=u(B,b,K)A,B,w=f(16684),f(16686),f(16644)K=J[w]Y,w=e[Y],f(16638)b=K[w]W=J[A]A=f(16590)w=W[A]A=0 W=w(D,A,T)w,j,T,A=0,8229115,0,1 K=b(W,w,A,T)u={[B]=K}Y=Y(e,U,V,u)e=f(16492)e=Y[e]e=e(Y)elseif 7292126>j then M,j={Y},J[f(16794)]else M=f(16689)j=J[M]j=j and 16312306 or 669716 end else if j<6915027 then V=f(16575)u=Y[V]j,U=u and 14016428 or 14782404,u elseif 6933459>j then V,j=b,K j=454669 elseif 6995925>j then j,B,b=12654978,nil,nil else E=f(16493)p=J[E]D=f(16517)h=J[D]E=p(h)M,j=E,437773 end end end end else if 8096247>j then if j<7871728 then if 7784685>j then if 7720939>j then M,j=E,13072271 elseif j<7755756 then j,V,u=14788036,nil,nil elseif 7775213>j then j=K and 12746629 or 6951636 else j=C[g[1]]M=f(16588)M=j[M]M=M(j)p=M j,M=p and 6218430 or 15347157,p end else if j<7819246 then j=h and 4329604 or 5524136 elseif 7857135>j then j,e=5888180,u h=e else A,w,W,M=f(16677),f(16770),f(16524),f(16536)j=J[M]M=f(16630)M=j[M]M=M(j,w)w=M M=f(16536)j=J[M]M=f(16630)M=j[M]M=M(j,W)W=I()T,ZW=f(16704),f(16779)C[W]=M M,l=f(16536),f(16491)j=J[M]M=f(16630)M=j[M]M=M(j,A)A=I()C[A]=M M=f(16536)j=J[M]M=f(16630)M=j[M]M=M(j,T)T=I()C[T]=M M=f(16536)j=J[M]M=f(16630)M=j[M]M=M(j,ZW)ZW=I()C[ZW]=M z=w[l]j,M=z and 13739940 or 6022840,z end end else if 8001268>j then if 7913457>j then j=C[g[1]]M=f(16702)M=j[M]M=M(j)M,j={},J[f(16508)]elseif j<7964403 then j,M=Z,D j=13656993 else E=C[g[1]]h=f(16691)p=E[h]M,j=p,15084493 end else if 8026869>j then j,U=Y,f(16559)Y=I()C[Y]=e e=J[U]V=Q(13528477,{Y,Z;g[3]})B={e(V)}U,u=B[1],B[2]V,e=j,U j=U and 8343807 or 2129985 elseif j<8061942 then j=316937 else K,W=j,f(16737)w=J[W]j,b=w and 9894190 or 4417159,w end end end else if 8225787>j then if 8197370>j then if j<8127224 then j=13953450 W=#V A=100 w=W>A b=w elseif j<8162297 then M=f(16615)j=C[g[3]]e=h j[M]=e j=5863091 elseif j<8180217 then E,j=D,Z j=708117 else M=f(16689)j=J[M]M=j()j,p=f(16748),3229795<=748567 M[j]=p j=1530926 end else if j<8206074 then h=f(16684)M=J[h]e,h=f(16633),f(16590)j=M[h]Z=E[e]e=24 D=Z-e Z=320 h=D/Z D,Z=.74,1 M={j(h,D,Z)}j,M=J[f(16655)],{k(M)}elseif j<8216571 then u,Y=f(16705),Z j=J[u]u=j(U)j=u and 8745739 or 14788036 else j,e,Y=J[f(16509)],f(16787),f(16500)Z=C[p]u,e,V,U=1,Z[e],f(16777),f(16573)e=e(Z,Y,U,u,V)e,M=f(16511),{}Z=C[p]Y,e=3.5,Z[e]e=e(Z,Y)end end else if j>8314366 then if j<8361215 then b=j j,B=u and 15538651 or 959517,u elseif 8383232>j then M={}p=c(p)E,h,Y,u,j,Z,U=nil,nil,nil,nil,J[f(16727)],nil,nil else e=f(16777)M=Z==e j=M and 13461915 or 12141427 end else if 8240891>j then h,j,Z,E,D,M,p=nil,J[f(16515)],nil,nil,nil,{},nil elseif j<8268796 then u,B=j,f(16788)V=J[B]j,U=V and 477710 or 10423614,V else w,B=1,f(16787)V=C[p]b,D,K,W,B=f(16547),nil,f(16573),f(16777),V[B]B=B(V,b,K,w,W)b=5 V=C[p]B=f(16511)B,j=V[B],11038033 B=B(V,b)end end end end end else if j<5511336 then if j<4826259 then if j>4496777 then if j<4642189 then if j<4523401 then j=E p=j j=6369474 elseif 4550538>j then M=f(16689)j=J[M]j=j and 10740040 or 7516389 elseif 4569483>j then j=C[g[1]]j=j and 15140302 or 6280384 else D,h,Z,M,e=f(16573),f(16780),1,f(16787),f(16777)j=C[p]M=j[M]M=M(j,h,D,Z,e)M=f(16618)j=J[M]j=j and 12842888 or 11970414 end else if j<4736400 then h,M=f(16519),f(16533)j=J[M]D=f(16542)M=j(E)j,E=f(16605),nil j=M[j]j=j(M,h,D)h,D,M=f(16637),f(16585),f(16605)M,e,p=j[M],f(16771),nil M=M(j,h,D)j,D=f(16605),f(16678)j,h=M[j],f(16707)j=j(M,h,D)h=j j=C[g[2]]M=f(16615)Z=J[e]e=f(16699)D=Z[e]e=f(16663)Z=D(e,h)h=nil j[M]=Z j,M=J[f(16625)],{}elseif 4784786>j then j=M and 16723967 or 9368350 else j=V j,U=16764928,u end end else if 4464776>j then if 4433543>j then D=C[p]j,V,w,b=8378624,f(16787),f(16740),f(16775)V,B,K=D[V],f(16775),1 V=V(D,B,b,K,w)D=C[p]B,V=.65,f(16511)V=D[V]V=V(D,B)elseif j<4442247 then U,e=f(16561),D j=Y[U]j=j and 15382998 or 4240001 elseif 4451976>j then E=f(16493)p=J[E]M,j=p,2266693 else e=f(16578)Z=E==e h,j=Z,15108557 end else if j<4474760 then U,j=V,B j=14176689 elseif 4477832>j then M,j={Y},J[f(16759)]else j=h and 8157433 or 5863091 end end end else if 5126044>j then if j<4979864 then if j<4880533 then V,b=U(u,V)j=V and 1913402 or 4271746 elseif j<4927382 then j=4240001 elseif j<4958103 then U,MW,Y=9,150,f(16540)e=J[Y]Y,u,V,D=f(16539),13,16,f(16742)Z=e[Y]Y,B=8,24 e=Z(Y,U,u)A,Z,u=46,f(16495),f(16540)U=J[u]u=f(16539)Y=U[u]u=14 U=Y(u,V,B)K,Y,W,B,b=58,f(16647),36,f(16540),40 V=J[B]B,T=f(16539),77 u=V[B]B=36 V=u(B,b,K)d,u,z,w,K=68,f(16549),52,25,f(16540)b=J[K]s,K=144,f(16539)B=b[K]K=22 b=B(K,w,W)W,B=f(16540),f(16537)w=J[W]W,ZW=f(16539),25 K=w[W]W,o,a=255,230,255 w=K(W,A,T)T=f(16540)A=J[T]K,T=f(16800),f(16539)W=A[T]T=200 A=W(T,ZW,z)W,z=f(16615),f(16540)ZW=J[z]z,l=f(16539),255 T=ZW[z]z=255 ZW=T(z,l,a)T,a=f(16571),f(16540)l=J[a]a,S=f(16539),165 z=l[a]a=138 l=z(a,s,S)z,S=f(16641),f(16540)s=J[S]N,S=51,f(16539)a=s[S]m,S=118,0 s=a(S,o,m)a,m=f(16586),f(16540)o=J[m]m=f(16539)S=o[m]m=255 o=S(m,N,d)E={[D]=e,[Z]=U,[Y]=V;[u]=b;[B]=w;[K]=A;[W]=ZW;[T]=l,[z]=s,[a]=o}D=I()C[D]=E E=y(5178014,{})Y=f(16730)e=J[Y]Y=f(16638)Z=e[Y]Y,U,W=f(16660),f(16657),0 e=Z(Y)B,Y=f(16694),f(16581)Z=I()C[Z]=e e=C[Z]e[Y]=U U,Y=16217583<=12721541,f(16747)e=C[Z]e[Y]=U e=C[Z]V=J[B]B,w,Y=f(16584),0,f(16584)u=V[B]V,X=f(16690),f(16647)U=u[V]e[Y]=U e=C[Z]Y,U=f(16755),1000000 e[Y]=U e=C[Z]U,Y=10507585>887324,f(16611)e[Y]=U e=C[Z]U,Y,B=p,f(16691),12 e[Y]=U U,e=f(16559),36 Y=I()u=Q(9961264,{g[3],Y})C[Y]=e e=J[U]U=e(u)u,K=f(16684),f(16572)U=J[u]u=f(16706)e=U[u]V=C[Y]u=V+B m,V=f(16742),18 U=e(u,V)FW=f(16540)e=I()C[e]=U V,B=f(16730),f(16529)u=J[V]V=f(16638)U=u[V]V=f(16498)u=U(V)U=I()C[U]=u o=f(16742)u=C[U]V=f(16581)u[V]=B GW,V=130,f(16621)u=C[U]b=J[K]K=f(16638)B=b[K]K,z=.5,-4 b=B(K,w)u[V]=b K,V,w=f(16644),f(16686),72 u=C[U]b=J[K]K=f(16604)B=b[K]K=320 b=B(K,w)ZW,K=16,f(16644)u[V]=b u=C[U]V=f(16718)b=J[K]K,w=f(16638),0 B=b[K]T=C[e]K=.5 A=T-ZW b=B(K,w,W,A)u[V]=b V,ZW,B=f(16781),1,1 u=C[U]u[V]=B B=1 u=C[U]V=f(16546)u[V]=B B,V=0,f(16538)u=C[U]u[V]=B u=C[U]B=C[Z]V=f(16691)u[V]=B B=f(16730)V=J[B]B=f(16638)u=V[B]B=f(16532)V=u(B)u=I()K,A,B=f(16710),.96,f(16691)C[u]=V V=C[u]b=C[U]V[B]=b B=L(13250453,{})V=I()C[V]=B B=C[V]b=B()B=I()C[B]=b b=C[u]W=C[B]w=W*A b[K]=w w=f(16730)K=J[w]w=f(16638)b=K[w]w,T=f(16804),-4 K=b(w)b,l=f(16581),f(16798)w=f(16628)K[b]=w b,A=f(16686),f(16644)W=J[A]A=f(16638)w=W[A]A=1 W=w(A,T,ZW,z)T=2 K[b]=W A=f(16644)W=J[A]A=f(16604)w=W[A]A,b=2,f(16718)W=w(A,T)K[b]=W W=C[D]b,A=f(16557),f(16495)w=W[A]K[b]=w b,W,w=f(16538),f(16730),0 K[b]=w w,b=2601552~=12747142,f(16634)K[b]=w b=f(16691)w=C[U]K[b]=w ZW=12 w=J[W]W=f(16638)b=w[W]W,T=f(16753),f(16782)w=b(W,K)b=f(16667)A=J[T]T=f(16638)W=A[T]T=0 A=W(T,ZW)W=f(16730)w[b]=A S,T=f(16495),f(16574)w=J[W]W=f(16638)b=w[W]W=f(16809)w=b(W)b,W=f(16643),135 w[b]=W b=f(16701)A=J[T]T=f(16638)W=A[T]z=J[l]l=f(16638)ZW=z[l]s=C[D]l=0 a=s[S]z=ZW(l,a)a=f(16798)l=J[a]a=f(16638)ZW=l[a]S=C[D]s=S[o]a=.65 l=ZW(a,s)s=f(16798)a=J[s]s=f(16638)ZW=a[s]o=C[D]s=1 S=o[m]a={ZW(s,S)}T,ZW={z;l,k(a)},f(16540)A=W(T)W,z=K,255 w[b]=A b,A=f(16691),f(16730)w[b]=W W=J[A]A=f(16638)b=W[A]A=f(16639)W=b(A)b,S=f(16701),f(16798)T=J[ZW]ZW=f(16539)A=T[ZW]ZW,l=255,255 T=A(ZW,z,l)l,A=f(16574),1.1 W[b]=T z,b=f(16694),f(16601)W[b]=A b,A=f(16609),.25 W[b]=A ZW=J[z]P,b,z=f(16537),f(16583),f(16583)T=ZW[z]ZW=f(16582)A=T[ZW]W[b]=A d,b,A=f(16647),f(16691),K W[b]=A T=f(16730)A=J[T]T,n,ZW=f(16638),f(16647),20 b=A[T]T=f(16809)A=b(T)b=I()C[b]=A A=C[b]T=f(16643)A[T]=ZW A=C[b]T=f(16701)z=J[l]l=f(16638)ZW=z[l]s=J[S]S=f(16638)a=s[S]S,N,xW=0,f(16647),f(16800)m=C[D]o=m[N]s=a(S,o)o=f(16798)S=J[o]o=f(16638)a=S[o]N=C[D]o=.43 m=N[d]S=a(o,m)m=f(16798)o=J[m]m=f(16638)a=o[m]m=.5 d=C[D]N=d[P]o=a(m,N)N=f(16798)m=J[N]N=f(16638)a=m[N]N=.57 P=C[D]d=P[n]m=a(N,d)d=f(16798)N=J[d]d=f(16638)a=N[d]n=C[D]d=1 P=n[X]N={a(d,P)}l={s;S,o,m,k(N)}N=0 z=ZW(l)A[T]=z A=C[b]ZW,T,l,a=W,f(16691),f(16572),0 A[T]=ZW ZW=f(16730)T=J[ZW]ZW=f(16638)A=T[ZW]ZW=f(16804)T=A(ZW)ZW,A=f(16659),f(16581)T[A]=ZW z=J[l]l=f(16638)ZW=z[l]l=.5 z=ZW(l,a)S,A=0,f(16621)T[A]=z A,s,l=f(16718),0,f(16644)z=J[l]l=f(16638)ZW=z[l]l,a=.5,0 z=ZW(l,a,s,S)T[A]=z l=f(16644)z=J[l]l,a,s,P,A=f(16638),-24,0,0,f(16686)ZW=z[l]S,l=1,1 z=ZW(l,a,s,S)t,l=1,f(16540)T[A]=z z=J[l]A,l,a=f(16557),f(16539),255 ZW=z[l]l,s,m=255,255,1 z=ZW(l,a,s)ZW=.88 T[A]=z A=f(16781)T[A]=ZW A,ZW,z,a=f(16538),0,f(16730),f(16741)T[A]=ZW A,ZW=f(16691),K T[A]=ZW ZW=J[z]z=f(16638)A=ZW[z]o,z=f(16786),f(16809)ZW=A(z,T)l=J[a]i,a,A=16,f(16638),f(16609)z=l[a]S=J[o]o=f(16638)s=S[o]o=0 S=s(o,m)m=f(16786)o=J[m]m=f(16638)s=o[m]m=.5 o=s(m,N)N=f(16786)m=J[N]d,N=1,f(16638)s=m[N]N=1 m={s(N,d)}a={S,o,k(m)}l=z(a)ZW[A]=l l=f(16730)z=J[l]l,S=f(16638),11 A=z[l]l=f(16804)z=A(l)l,A=f(16620),f(16581)z[A]=l s,m=f(16644),18 a=J[s]A,s=f(16718),f(16604)l=a[s]s=14 a=l(s,S)s,o=f(16644),0 z[A]=a a=J[s]s,A,S,d=f(16638),f(16686),-28,0 l=a[s]s=1 a=l(s,S,o,m)z[A]=a m,a,l,A,s=.5,f(16730),1,f(16781),f(16744)z[A]=l A,l,o=f(16691),K,f(16572)z[A]=l l=J[a]a=f(16638)A=l[a]a=f(16804)l=A(a)A=I()a=f(16581)C[A]=l l=C[A]N=.5 l[a]=s a=f(16621)l=C[A]S=J[o]o=f(16638)s=S[o]o=.5 S=s(o,m)l[a]=S o,a=f(16644),f(16718)l=C[A]S=J[o]m,o=5,f(16638)s=S[o]o=0 S=s(o,m,N,d)l[a]=S a,m=f(16686),14 l=C[A]o=f(16644)S=J[o]o=f(16604)s=S[o]o=14 S=s(o,m)o=f(16537)l[a]=S l=C[A]d,a=.5,f(16557)S=C[D]s=S[o]l[a]=s X,s,a,o=0,.72,f(16781),f(16782)l=C[A]l[a]=s l=C[A]a,m,s=f(16538),0,0 l[a]=s l=C[A]a,N,s=f(16691),.5,z l[a]=s s=f(16730)a=J[s]JW,s=0,f(16638)l=a[s]s=f(16753)S=C[A]a=l(s,S)S=J[o]o=f(16638)s=S[o]l,o=f(16667),1 S=s(o,m)a[l]=S s=f(16730)a=J[s]s=f(16638)l=a[s]s=f(16804)a=l(s)l=I()s=f(16581)C[l]=a a=C[l]m,S=f(16572),f(16791)a[s]=S a=C[l]o=J[m]s,m=f(16621),f(16638)S=o[m]m=.5 o=S(m,N)a[s]=o a=C[l]N,s,m=5,f(16718),f(16644)o=J[m]m=f(16638)S=o[m]m=0 o=S(m,N,d,P)a[s]=o N,s,m=7,f(16686),f(16644)a=C[l]o=J[m]m=f(16604)S=o[m]m=7 o=S(m,N)a[s]=o m=f(16537)a=C[l]o=C[D]P,s=1,f(16557)S=o[m]a[s]=S S=0 a=C[l]s=f(16538)a[s]=S S,s=2,f(16789)a=C[l]a[s]=S s,m=f(16691),f(16782)a=C[l]S=z a[s]=S S=f(16730)s=J[S]S,N=f(16638),0 a=s[S]o=C[l]S=f(16753)s=a(S,o)a=f(16667)o=J[m]m=f(16638)S=o[m]m=1 o=S(m,N)S=f(16730)s[a]=o s=J[S]S=f(16638)a=s[S]o,S=f(16783),f(16596)s=a(S)a=I()C[a]=s N,S=f(16644),f(16581)s=C[a]n=0 s[S]=o S,d=f(16579),0 s=C[a]o=13813670~=9205017 s[S]=o s=C[a]m=J[N]S,N=f(16718),f(16604)o=m[N]N=18 m=o(N,d)s[S]=m S,N=f(16686),f(16644)s=C[a]d=-80 m=J[N]N=f(16638)o=m[N]N=1 m=o(N,d,P,n)s[S]=m S=f(16781)s=C[a]o,d=1,f(16694)s[S]=o P=f(16694)S=C[a]N=J[d]d=f(16773)m=N[d]N=f(16510)o=m[N]d=J[P]P=f(16654)N=d[P]d=f(16548)m=N[d]s=E(S,o,m)N,o,S,d=f(16615),f(16507),f(16615),f(16694)s=C[a]s[S]=o s=C[a]S=f(16516)m=C[D]o=m[N]s[S]=o s=C[a]S,o=f(16592),12 s[S]=o s=C[a]S=f(16563)N=J[d]d=f(16563)m=N[d]N=f(16785)o=m[N]s[S]=o s=C[a]P,d=-60,f(16694)N=J[d]S,d=f(16616),f(16616)m=N[d]N=f(16808)o=m[N]d=f(16644)s[S]=o s=C[a]S,o=f(16691),z s[S]=o o=f(16730)S=J[o]o=f(16638)s=S[o]o=f(16596)S=s(o)m=f(16697)s=I()o=f(16581)C[s]=S n=0 S=C[s]S[o]=m S=C[s]N=J[d]d,o=f(16638),f(16718)m=N[d]d=1 N=m(d,P,n,X)d=f(16644)S[o]=N P=18 S=C[s]o=f(16686)N=J[d]d=f(16604)m=N[d]d=60 N=m(d,P)S[o]=N n,P=f(16694),f(16694)S=C[s]m,o=1,f(16781)S[o]=m o=C[s]d=J[P]P=f(16773)N=d[P]d=f(16530)m=N[d]P=J[n]n=f(16654)d=P[n]X,P=0,f(16497)N=d[P]S=E(o,m,N)S=C[s]m,o=f(16528),f(16615)S[o]=m o,d=f(16516),f(16571)S=C[s]N=C[D]m=N[d]S[o]=m o=f(16592)S=C[s]m,P=10,f(16694)S[o]=m S=C[s]o=f(16563)d=J[P]P=f(16563)N=d[P]d=f(16682)m=N[d]S[o]=m o,m,P=f(16691),z,f(16644)S=C[s]S[o]=m m=f(16730)o=J[m]m=f(16638)S=o[m]m=f(16596)o=S(m)S=I()C[S]=o N,m=f(16739),f(16581)o=C[S]o[m]=N o=C[S]m=f(16718)d=J[P]P=f(16604)N=d[P]n,P=31,32 d=N(P,n)P=f(16644)o[m]=d o=C[S]n,m=-46,f(16686)d=J[P]P=f(16638)N=d[P]P=1 d=N(P,n,X,i)o[m]=d N,X,m=1,f(16694),f(16781)o=C[S]n=f(16694)o[m]=N m=C[S]P=J[n]n=f(16773)d=P[n]P=f(16606)N=d[P]n=J[X]X=f(16654)P=n[X]n,X=f(16762),0 d=P[n]o=E(m,N,d)N,m,P=f(16570),f(16615),f(16571)o=C[S]o[m]=N n=f(16694)o=C[S]d=C[D]N=d[P]m=f(16516)o[m]=N N=11 o=C[S]m=f(16592)o[m]=N o=C[S]P=J[n]m,n=f(16563),f(16563)d=P[n]P,n=f(16785),f(16694)N=d[P]i=3 o[m]=N o=C[S]m=f(16616)P=J[n]n=f(16616)d=P[n]P=f(16808)N=d[P]o[m]=N m=f(16691)o=C[S]N=K o[m]=N N=f(16730)m=J[N]N=f(16638)o=m[N]P,N=f(16644),f(16804)m=o(N)o,N=f(16581),f(16735)n=-28 m[o]=N o=f(16686)d=J[P]P=f(16638)N=d[P]P=1 d=N(P,n,X,i)m[o]=d fW,P,X,i,o,n=f(16798),f(16644),1,-11,f(16718),14 d=J[P]P=f(16638)N=d[P]P=0 d=N(P,n,X,i)m[o]=d n,o,P=f(16782),f(16557),f(16549)d=C[D]X=0 N=d[P]m[o]=N o,N=f(16538),0 m[o]=N o,N=f(16634),8682761~=1893434 m[o]=N N,d,o=K,f(16730),f(16691)m[o]=N i=0 N=J[d]d=f(16638)o=N[d]d,gW=f(16753),f(16537)N=o(d,m)o=f(16667)P=J[n]n=f(16638)d=P[n]n=1 P=d(n,X)d=f(16730)N[o]=P N=J[d]d,P=f(16638),f(16564)o=N[d]d=f(16804)N=o(d)d=f(16581)o=I()C[o]=N N=C[o]N[d]=P X=f(16644)N=C[o]n=J[X]X=f(16638)P=n[X]d,X=f(16686),.08 n=P(X,i,t,JW)N[d]=n d,X=f(16557),f(16537)N=C[o]n=C[D]P=n[X]i=0 N[d]=P P,d=0,f(16538)N=C[o]N[d]=P P,d=m,f(16691)N=C[o]N[d]=P X,P=f(16782),f(16730)d=J[P]P=f(16638)N=d[P]P=f(16753)n=C[o]d=N(P,n)n=J[X]X,N=f(16638),f(16667)P=n[X]X=1 n=P(X,i)d[N]=n P=f(16730)d=J[P]i,P=f(16574),f(16638)N=d[P]P=f(16809)d=N(P)P=f(16701)N=I()C[N]=d d=C[N]X=J[i]i=f(16638)n=X[i]JW=J[fW]fW=f(16638)t=JW[fW]kW=C[D]fW=0 jW=kW[xW]JW=t(fW,jW)jW=f(16798)fW=J[jW]jW=f(16638)t=fW[jW]xW=C[D]kW=xW[gW]jW=.85 fW=t(jW,kW)kW=f(16798)jW=J[kW]kW=f(16638)t=jW[kW]gW=J[FW]FW,kW=f(16539),1 xW=gW[FW]FW=255 gW={xW(FW,GW,MW)}jW={t(kW,k(gW))}i={JW,fW,k(jW)}X=n(i)d[P]=X t=f(16555)d=C[N]kW=f(16694)n=C[o]P,xW=f(16691),f(16694)d[P]=n P=f(16700)d=C[g[4]]n=C[U]i=J[t]t=f(16638)X=i[t]t=.32 jW=J[kW]kW=f(16587)fW=jW[kW]jW=f(16676)JW=fW[jW]kW=J[xW]xW=f(16599)jW=kW[xW]kW=f(16805)fW=jW[kW]xW=0 i=X(t,JW,fW)t,jW,P=f(16718),f(16644),d[P]fW=J[jW]jW=f(16638)JW=fW[jW]kW,jW=0,.5 gW=C[e]fW=JW(jW,kW,xW,gW)JW,jW=f(16546),0 X={[t]=fW,[JW]=jW}P=P(d,n,i,X)d=f(16492)d,t=P[d],f(16555)d=d(P)d=C[g[4]]n=C[u]i=J[t]t=f(16638)X=i[t]kW=f(16694)jW=J[kW]kW,t=f(16587),.32 fW=jW[kW]xW,jW=f(16694),f(16676)JW=fW[jW]kW=J[xW]xW=f(16599)jW=kW[xW]P=f(16700)P,kW=d[P],f(16805)fW=jW[kW]i=X(t,JW,fW)t,kW=f(16710),f(16554)JW=C[B]X={[t]=JW}P=P(d,n,i,X)xW,d=f(16764),f(16492)d=P[d]d=d(P)n=I()i,d=f(16738),9074453<=6340290 P=I()C[P]=d JW,d=f(16551),8461571<=1540656 C[n]=d X=J[i]i=f(16810)d=X[i]i=I()X=d()d=I()C[d]=X X={}C[i]=X t=J[JW]JW=f(16661)X=t[JW]JW=C[i]jW=C[g[5]]fW=jW[kW]xW=fW[xW]kW=L(14945736,{P,d,b;n,A})jW={xW(fW,kW)}t=X(JW,k(jW))JW=f(16513)t=J[JW]JW=f(16534)X=t[JW]j=X and 7485156 or 11218263 else u=f(16771)M=J[u]u,U=f(16640),D j=M[u]B=f(16658)V=J[B]B=f(16646)u=V[B]W=7 B=p[U]w=U*W K=E+w w=256 b=K%w V={u(B,b)}M=j(k(V))h[U]=M j,U=1146915,nil end else if j<4997272 then E=f(16765)p=J[E]M,j=p,p and 3758706 or 2865751 elseif j<5044122 then E=f(16715)p=J[E]M,j=p,p and 11781480 or 7407842 else j,M=nil,f(16680)p=j j=J[M]j=j and 12352889 or 16379380 end end else if j>5345443 then if j<5440678 then j=16116204 elseif 5490343>j then j=B and 11126612 or 7738092 else j=C[g[1]]j=j and 10103604 or 3206242 end else if 5214879>j then p=I()M=f(16773)C[p]=x[1]E=x[2]h=I()C[h]=x[3]j=C[p]D=E j[M]=D M,E=f(16559),nil D=H(605714,{p;h})h=c(h)p=c(p)j=J[M]M=j(D)j,M=J[f(16589)],{}elseif 5271712>j then h,Z=p(E,h)j=h and 12332409 or 3380327 else j,M=J[f(16669)],{Y}end end end end else if j>5926325 then if j>6041528 then if j<6175932 then if j<6047160 then U,D=not Y,D+e M=D<=Z M=U and M U=D>=Z U=Y and U M=U or M U=702997 j=M and U M=13314455 j=j or M elseif 6100410>j then U=f(16544)j=J[U]b=f(16575)B=Y[b]b={j(B)}V,j,U,u=b[3],12034415,b[1],b[2]else j=B and 4415111 or 1697331 end else if j<6210237 then A=f(16512)W=J[A]A=f(16569)w=W[A]b,j=w,15582172 elseif j<6218174 then h,e=j,f(16671)Z=p[e]e=200 D=Z==e E,j=D,D and 10651461 or 14815685 else j,h=15347157,f(16595)E=p[h]M=E end end else if j<6018487 then if 5965494>j then V,b=U(u,V)j=V and 6312641 or 3674224 elseif 5970102>j then b=j j,B=u and 4244609 or 14078382,u elseif 5993910>j then M=C[g[1]]j,p=16681982,M else h=f(16765)E=J[h]j,h=11192662,f(16594)p=E[h]M=p end else if j<6030264 then l=f(16552)z=w[l]l=f(16784)l,j=z[l],13739940 l=l(z)M=l elseif 6038968>j then j=M and 13975979 or 10419006 else j,M=J[f(16692)],{}end end end else if 5760175>j then if 5626027>j then if 5526952>j then M=f(16740)j=Z==M j=j and 8507140 or 8387840 elseif 5544361>j then j=Y Y=I()U=f(16559)C[Y]=e V=O(5498536,{Y;Z;g[3]})e=J[U]B={e(V)}u,U,V=B[2],B[1],j e,j=U,U and 5966518 or 13720995 elseif j<5582506 then u=f(16559)D=J[u]B=f(16618)V=J[B]u=D(V,U)j=6790863 else M=f(16689)j=J[M]j=j and 15898598 or 7868144 end else if j<5662124 then h,M=f(16633),f(16733)j=p[M]E=j M=E[h]h=0 j=M<=h j=j and 6439620 or 8201466 elseif j<5680301 then p=C[g[1]]M,j=p,p and 16491000 or 11530080 else Y,j,U=nil,11841386,nil end end else if j>5861555 then if j<5868467 then M=f(16740)j=Z==M j=j and 12266871 or 16021481 elseif j<5881011 then j=D j,M=11822953,h else D,U,u=nil,nil,nil Y=c(Y)j=11979118 Z=c(Z)end else if 5840818>j then E,p=x[2],x[1]h=C[g[1]]M,j=h,h and 13860775 or 4165247 elseif 5847986>j then j,E,p={},x[2],x[1]D=#p M,h,Z=1,j,D D=1 e=D D=0 Y=e<D D,j=M-e,6042808 elseif j<5856178 then D,Y=Z(h,D)j=D and 4435591 or 14894535 else j=4980376 end end end end end end end else if 13265557>j then if j<10975311 then if 9698856>j then if j>9130775 then if j>9380894 then if j>9579300 then if j<9597477 then Z=0 D=E>Z j,M=4134014,D elseif 9614629>j then b=f(16533)B=J[b]V=f(16696)b=B(u)D=V..b B=f(16712)V=J[B]B=V(D)B=f(16618)V=J[B]j=V and 51713 or 8284925 else j=h()j=10527553 end else if 9421855>j then h=C[g[1]]p,M,E,j=x[1],h,x[2],h and 11822953 or 15002058 elseif j<9511714 then U,j=f(16552),677396 Y=E[U]U=f(16784)U=Y[U]U=U(Y)M=U else p=f(16689)M=J[p]p=M()E,M=nil,f(16695)p[M]=E j=11792232 end end else if j>9277979 then if j<9339421 then D=not h j=D and 10544450 or 15496665 elseif j<9354781 then j,M,p=J[f(16731)],{},nil else M=f(16689)j=J[M]j=j and 8193274 or 1530926 end else if 9162008>j then j=M and 15803875 or 14659008 elseif 9194521>j then D,p=x[4],x[1]j=C[g[1]]Z,j,E,h=x[5],j and 86530 or 11586402,x[2],x[3]elseif j<9207833 then D=f(16716)h=p[D]j,D=14890951,f(16652)E=h~=D M=E else K=0 b=C[g[2]]j=8536837 B=b>K u=B end end end else if 8719370>j then if j>8555269 then if j<8597510 then M=f(16536)j=J[M]h=f(16703)h,E=j[h],4423816~=9596197 p=C[g[2]]M={h(j,p,E)}j,M=J[f(16724)],{k(M)}elseif 8661000>j then E=1.15 M=p*E E=1 j=M%E M,D,E=8,11,j h=E*D j=M+h h,M=j,f(16686)j=C[g[5]]e=f(16644)Z=J[e]e=f(16604)D=Z[e]Z=D(h,h)h,Y=nil,.38 j[M]=Z M,Z=f(16781),.62 j=C[g[5]]e=E*Y E=nil D=Z+e j[M]=D j=9341213 else h,p,e,E=f(16535),x[1],f(16765),f(16533)M=J[E]E=M(p)Y=2 Z=J[e]e=f(16674)D=Z[e]e=f(16578)Z=D(e,Y)M=h..Z j=E..M M={j}j=J[f(16746)]end else if 8394240>j then j=1377323~=13689762 C[g[1]]=j p=f(16544)M=J[p]j=5251744 D=C[g[2]]Z={M(D)}h,p,E=Z[3],Z[1],Z[2]elseif 8452610>j then e,Y=D(Z,e)j=e and 14870982 or 237575 elseif 8521988>j then e,j=f(16557),6730958>=6193854 C[g[4]]=j u=f(16641)M=C[g[5]]U=C[g[6]]Y=U[u]M[e]=Y j=823833 M=C[g[3]]e,u=f(16516),f(16641)U=C[g[6]]Y=U[u]M[e]=Y M=C[g[2]]u,e,V=f(16540),f(16516),238 U=J[u]B,u=208,f(16539)Y=U[u]u=185 U=Y(u,V,B)M[e]=U e,Y=f(16598),9395487<6670028 M=C[g[7]]M[e]=Y e=f(16557)M=C[g[8]]u=f(16641)U=C[g[6]]Y=U[u]M[e]=Y else U,j=u,V j=14782404 end end else if j>8990226 then if 9010195>j then e=f(16687)D=C[p]u,Z,U=f(16807),f(16787),.68 Z,Y=D[Z],f(16501)Z=Z(D,e,Y,U,u)D=y(1417771,{})e=D()Z=not e j=Z and 10843467 or 14095791 elseif 9070869>j then E=C[g[1]]h,j=f(16691),14165425 p=E[h]M=p else p,M,j=nil,{},J[f(16645)]end else if j<8741899 then M=f(16533)j=J[M]p=C[g[1]]M=j(p)p=M M=f(16533)j=J[M]E=C[g[2]]M=j(E)E=M M=f(16544)j=J[M]Z=C[g[3]]e={j(Z)}M,j,D,h=e[1],3906167,e[3],e[2]Z=M elseif j<8830221 then u,b=f(16559),f(16624)j=J[u]B=J[b]b={j(B,U)}u=b[1]B,j,V=u,u and 11372379 or 5482151,b[2]elseif j<8943633 then j=D and 7097049 or 8229115 else M=not p j=M and 16453111 or 13583775 end end end end else if j>10444350 then if j>10641733 then if 10858827>j then if j<10695750 then Z,Y=j,f(16766)e=p[Y]j,D=e and 233991 or 3179617,e elseif 10791753>j then M,E=f(16689),11087699~=13264277 j=J[M]M=j()j=f(16748)M[j]=E j=7516389 else U,e=f(16573),f(16787)Z=C[p]Y,e,M,j,V,u=f(16500),Z[e],{},J[f(16603)],f(16777),1 e=e(Z,Y,U,u,V)Z=C[p]Y,e=3.5,f(16511)e=Z[e]e=e(Z,Y)end else if j<10875724 then D=f(16689)h=J[D]D=h()h,j=f(16748),1247782 E=D[h]M=E elseif 10906957>j then j,M=3796084,E else j,p=1317416,nil end end else if 10583107>j then if 10496320>j then M,p=f(16511),0 j=C[g[1]]M=j[M]M=M(j,p)M,j={},J[f(16602)]elseif j<10536001 then p,E,M,j,h=nil,nil,{},J[f(16743)],nil elseif j<10556482 then u,Y,U,Z=f(16807),f(16501),.68,f(16787)D=C[p]e,Z=f(16687),D[Z]Z=Z(D,e,Y,U,u)D=R(5014169,{})e=D()Z=not e j=Z and 8222459 or 14629311 else Y=f(16557)e=C[g[5]]u=C[g[6]]V=f(16537)U=u[V]e[Y]=U Y,V=f(16516),f(16571)e=C[g[3]]u=C[g[6]]U=u[V]j=8914704 e[Y]=U V=f(16571)e=C[g[2]]u=C[g[6]]Y=f(16516)U=u[V]e[Y]=U U=7581928>=5132957 e=C[g[7]]Y,V=f(16598),f(16537)e[Y]=U e=C[g[8]]u=C[g[6]]U=u[V]Y=f(16557)e[Y]=U end else if j<10607428 then p,u,Z=f(16700),f(16694),f(16555)M=C[g[3]]E=C[g[4]]D=J[Z]K,Z,V=12,f(16638),f(16694)h=D[Z]U=J[u]u,Z,p=f(16587),.24,M[p]Y=U[u]U=f(16577)e=Y[U]u=J[V]V=f(16599)U=u[V]u=f(16729)Y=U[u]D=h(Z,e,Y)U,u,Z=f(16644),0,f(16718)Y=J[U]U=f(16638)e=Y[U]V,U=0,.5 b=C[g[5]]B=b-K Y=e(U,u,V,B)e,U=f(16546),1 h,V,B={[Z]=Y;[e]=U},f(16694),f(16694)p=p(M,E,D,h)e=f(16555)M=C[g[3]]h=C[g[6]]Z=J[e]e=f(16638)D=Z[e]u=J[V]V,e=f(16587),.24 U=u[V]u=f(16577)Y=U[u]V=J[B]B=f(16599)u=V[B]V=f(16729)U=u[V]E,j=f(16700),J[f(16494)]Z=D(e,Y,U)U=C[g[7]]u,e=.96,f(16710)Y=U*u D,E={[e]=Y},M[E]E=E(M,h,Z,D)M=f(16492)h=Q(10115381,{g[8]})M=E[M]M=M(E)M=f(16492)M=p[M]M=M(p)E=f(16506)M=p[E]p,E=nil,f(16764)E=M[E]E=E(M,h)h=f(16769)E=J[h]h=f(16709)M=E[h]h=.3 D=y(5678253,{g[8]})E=M(h,D)M={}elseif j<10624580 then j=K and 4475016 or 1503789 else X={}t=r(9393439,{P,a})JW=f(16591)M,j={X},J[f(16708)]X[JW]=t t=q(9191705,{P,S,s;n;l;D,N;o;g[4]})JW=f(16787)X[JW]=t JW=f(16511)t=q(13050255,{P;i;g[4],U;e,u,B;Z})X[JW]=t end end end else if j>10044466 then if j>10357564 then if j<10395453 then h=f(16595)E=p[h]M,j=E,13040014 elseif j<10421310 then p,j=nil,2345031 else B,K,W=j,j,f(16512)w=J[W]j,b=w and 6202557 or 15582172,w end else if j<10109492 then D,B,w=f(16797),f(16648),f(16533)j=C[g[1]]E,V,u=f(16722),f(16613),f(16608)h=C[g[2]]K=J[w]Z,e,U,b=f(16675),f(16790),f(16566),f(16745)W=C[g[3]]w=K(W)Y={[U]=u,[V]=B,[b]=w}p={[E]=h,[D]=Z;[e]=Y}M=j(p)p=M M,j=p,p and 6217918 or 9132311 elseif j<10153526 then p=C[g[1]]j,M=p and 7977203 or 15084493,p elseif j<10267449 then h=L(505359,{g[3]})M=f(16559)j=J[M]M=j(h)j=11480415 else E,h=f(16726),f(16751)M=C[g[1]]E=M[E]E=E(M,h)j=E and 11678053 or 14052781 end end else if j>9910830 then if j<9944367 then M=f(16689)j=J[M]j=j and 14972873 or 13388185 elseif j<9973296 then M=f(16588)j=C[g[1]]M=j[M]M=M(j)p=M j,M=p and 10371901 or 13040014,p else j,M=J[f(16632)],{}end else if j<9820715 then M,j,p={},J[f(16760)],nil elseif j<9865005 then j=K and 7237853 or 11322714 elseif j<9880365 then j=2392649 else A=f(16737)W=J[A]A=f(16569)w=W[A]j,b=4417159,w end end end end end else if j>12008302 then if 12479613>j then if 12347257>j then if 12228213>j then if j<12086129 then V,b=U(u,V)j=V and 122371 or 2143297 elseif j<12139635 then p=f(16689)M=J[p]j=M and 9573156 or 11792232 elseif 12165491>j then j,Y,V=823833,f(16557),f(16537)e=C[g[5]]u=C[g[6]]U=u[V]V=f(16571)e[Y]=U e=C[g[3]]u=C[g[6]]Y=f(16516)U=u[V]e[Y]=U Y=f(16516)e=C[g[2]]V=f(16571)u=C[g[6]]U=u[V]e[Y]=U Y,U=f(16598),8544005<12423548 e=C[g[7]]e[Y]=U V,Y=f(16537),f(16557)e=C[g[8]]u=C[g[6]]U=u[V]e[Y]=U else h,j=f(16691),4760209 E=C[g[1]]p=E[h]M=p end else if 12299640>j then V,e,j=238,f(16557),16293874>=15183312 C[g[4]]=j M=C[g[5]]u=f(16641)U=C[g[6]]Y=U[u]M[e]=Y M=C[g[3]]u,e,j=f(16641),f(16516),8914704 U=C[g[6]]Y=U[u]u=f(16540)M[e]=Y e=f(16516)M=C[g[2]]U=J[u]B,u=208,f(16539)Y=U[u]u=185 U=Y(u,V,B)u,Y=f(16641),6761167>=11927404 M[e]=U M=C[g[7]]e=f(16598)M[e]=Y e=f(16557)M=C[g[8]]U=C[g[6]]Y=U[u]M[e]=Y elseif j<12337017 then D=h M=I()D,j=nil,5251744 C[M]=Z e,Z=f(16559),M M=J[e]Y=R(11544929,{Z})Z=c(Z)e=M(Y)else j=C[g[1]]M=f(16502)M=j[M]M=M(j)M,j={},J[f(16752)]end end else if j<12407931 then if j<12359033 then M=f(16559)j=J[M]D=f(16680)h=J[D]D={j(h)}E,M=D[2],D[1]h=M j,M=h and 10877260 or 3796084,h elseif 12386426>j then M,E=f(16773),x[2]h=I()p=I()C[p]=x[1]C[h]=x[3]D=E j=C[p]j[M]=D E=nil D=Q(622611,{p;h})p=c(p)M=f(16559)j=J[M]h=c(h)M=j(D)M,j={},J[f(16796)]else j=1 M={j}j=J[f(16799)]end else if 12437372>j then j=E and 6497990 or 4480649 elseif j<12469373 then j=M and 3112031 or 14033325 else p=C[g[1]]M,j=p,p and 12189556 or 4760209 end end end else if 13008269>j then if j>12787846 then if 12835976>j then j=C[g[1]]M=f(16502)M=j[M]M=M(j)j=7346400 elseif 12909706>j then M=f(16559)h=y(13236116,{g[3]})j=J[M]M=j(h)j=11970414 else h,j,E,M,p=nil,J[f(16685)],nil,{},nil end else if j<12501117 then U,b=f(16544),f(16561)j=J[U]B=Y[b]b={j(B)}U,j,u,V=b[1],5964470,b[2],b[3]elseif j<12585088 then E=f(16738)p=J[E]E=f(16810)M=p[E]p=M()D=20 M=C[g[2]]j=p-M p=j j=C[g[3]]e,M=80,f(16643)Z=p*e h=D+Z D=360 E=h%D j[M]=E M=C[g[4]]j=not M j=j and 8621319 or 11159893 elseif 12700803>j then V,b=U(u,V)j=V and 15630813 or 4917910 else M,j={Y},J[f(16545)]end end else if j<13067407 then if 13045134>j then j=M and 14733250 or 9777962 elseif j<13056399 then j=y(1339944,{g[1],g[2],g[3],g[4];g[5],g[6],g[7],g[8]})E=x[2]M,h,p=E,j,x[1]j=E and 9585445 or 4134014 else M,j={},J[f(16558)]end else if j<13154193 then j=M and 14987722 or 7402722 elseif j<13243284 then M=f(16618)j=J[M]E=f(16533)p=J[E]h=C[g[1]]E={p(h)}M=j(k(E))M,j={},J[f(16614)]else p=f(16513)M=J[p]p=f(16534)j=M[p]p=j j=not p j=j and 12407675 or 5645996 end end end end else if 11517279>j then if j<11197014 then if 11162453>j then if j<11026000 then b,U=f(16575),f(16544)j=J[U]B=Y[b]b={j(B)}U,V,j,u=b[1],b[3],4843156,b[2]elseif j<11082322 then h,u,U,Z,M,Y,E,j=nil,nil,nil,nil,{},nil,nil,J[f(16672)]p=c(p)elseif 11143252>j then j,U=V,nil h=j j,Y,u,V=14063534,nil,nil,nil else E=1 j=C[g[5]]M=f(16781)j[M]=E j=9341213 end else if 11168597>j then M=C[g[1]]j=not M j=j and 14896071 or 3538028 elseif j<11182421 then j,M=J[f(16713)],{}else j=M and 15136206 or 1317416 end end else if j>11398748 then if j<11452766 then M=f(16689)j=J[M]j=j and 6544072 or 13062543 elseif j<11493983 then M=f(16511)j=C[p]M,h=j[M],3.5 M=M(j,h)j,M=J[f(16619)],{}else E=f(16738)p=J[E]E=f(16810)M=p[E]p=M()M=C[g[2]]j=p-M p,D,M=j,20,f(16643)j=C[g[3]]e=80 Z=p*e h=D+Z D=360 E=h%D j[M]=E M=C[g[4]]j=not M j=j and 13477788 or 13943210 end else if 11209814>j then j=11533152>14891975 M={j}j=J[f(16754)]elseif j<11270488 then j,X,JW=J[f(16756)],{},f(16591)t=q(5838002,{P,a})X[JW]=t t=v(16623100,{P;S,s,n,l;D;N;o;g[4]})JW=f(16787)X[JW]=t M={X}t=O(16266737,{P;i,g[4];U,e;u;B;Z})JW=f(16511)X[JW]=t elseif 11347546>j then B,b,j=nil,nil,5964470 else K,b=j,V j=V and 8097015 or 13953450 end end end else if j>11807592 then if j<11967341 then if j<11832169 then j=M and 16400373 or 4712592 elseif j<11902827 then Z,U=e(D,Z)j=Z and 15540187 or 5399205 else j=C[p]E,D,Z,h,M=f(16570),.2,f(16807),f(16528),f(16787)M=j[M]M=M(j,E,h,D,Z)j=C[g[2]]M=j()E=M j=not E j=j and 4571787 or 6372546 end else if 11974766>j then j=C[p]M,h=f(16511),3.5 M=j[M]M=M(j,h)M,j={},J[f(16514)]elseif j<11980654 then D=C[p]Y,Z=f(16499),f(16787)Z,u,U,V=D[Z],.92,f(16793),f(16807)Z=Z(D,Y,U,u,V)Y=f(16769)Z=J[Y]U,Y=f(16496),f(16642)D=Z[Y]Y=.08 Z=D(Y)Z=f(16517)D=J[Z]u={D(h,U)}Y,Z=u[2],u[1]D=not Z j=D and 1135138 or 1241637 else b=C[g[2]]j,K=4809363,0 B=b>K u=B end end else if 11632227>j then if j<11528544 then M=f(16689)j=J[M]M=j()j=f(16695)E=O(14203826,{p})M[j]=E j=11964269 elseif 11537504>j then j=M and 12829064 or 7346400 elseif 11565665>j then M=f(16702)j=C[g[1]]M=j[M]M=M(j)M,j={},J[f(16688)]else j=E and 6858449 or 7792366 end else if j<11729766 then M=C[g[1]]p,j=M,8028405 elseif 11786856>j then E,j=f(16493),7407842 p=J[E]M=p else K=12 M=C[g[3]]Z=f(16555)E=C[g[4]]D=J[Z]u,Z=f(16694),f(16638)h=D[Z]V=f(16694)U=J[u]p,u,Z=f(16700),f(16587),.24 Y=U[u]U=f(16577)e=Y[U]p=M[p]u=J[V]V=f(16599)U=u[V]u=f(16729)Y=U[u]u,U=0,f(16644)D=h(Z,e,Y)V=0 Y=J[U]U=f(16638)e=Y[U]b=C[g[5]]B=b-K Z,U=f(16718),.5 Y=e(U,u,V,B)e,U=f(16546),1 h={[Z]=Y;[e]=U}p=p(M,E,D,h)V=f(16694)M=C[g[3]]e=f(16555)h=C[g[6]]j=J[f(16772)]Z=J[e]e=f(16638)D=Z[e]u=J[V]V,B=f(16587),f(16694)U=u[V]e,u=.24,f(16577)Y=U[u]V=J[B]B=f(16599)u=V[B]V=f(16729)U=u[V]Z=D(e,Y,U)E=f(16700)E,e=M[E],f(16710)U=C[g[7]]u=.96 Y=U*u D={[e]=Y}E=E(M,h,Z,D)M=f(16492)h=H(12472189,{g[8]})M=E[M]M=M(E)M=f(16492)M=p[M]M=M(p)E=f(16506)M=p[E]E=f(16764)E,p=M[E],nil E=E(M,h)h=f(16769)E=J[h]h=f(16709)D=H(14612926,{g[8]})M=E[h]h=.3 E=M(h,D)M={}end end end end end end else if j>14913223 then if j<15954151 then if 15395798>j then if j>15096525 then if j>15243729 then if j<15365077 then j=M and 3299428 or 9129239 elseif j<15388630 then b,U=f(16561),f(16544)j=J[U]B=Y[b]b={j(B)}j,V,U,u=12654978,b[3],b[1],b[2]else JW=f(16551)t=J[JW]JW,kW=f(16661),f(16513)X=t[JW]JW=C[i]jW=J[kW]kW=f(16534)fW=jW[kW]jW,kW=f(16522),f(16733)jW=fW[jW]jW=jW(fW,kW)xW=f(16764)xW=jW[xW]kW=H(13964202,{P;V,B;u})j=10632005 fW={xW(jW,kW)}t=X(JW,k(fW))end else if 15110861>j then j,M=D,h j=13860775 elseif 15124686>j then j,p,M=J[f(16626)],nil,{}elseif j<15138254 then E,p=f(16517),f(16765)M=J[p]p,D=f(16594),f(16802)j=M[p]p=J[E]M=j(p)p=M h=p[D]D=f(16720)E=h~=D j,M=E and 9197337 or 14890951,E else j,M=J[f(16768)],{}end end else if 14994890>j then if j<14938056 then e,Y=D(Z,e)j=e and 13729187 or 4936854 elseif j<14959304 then j=C[g[1]]j=j and 9985329 or 11507551 elseif 14980297>j then M=f(16689)j=J[M]M=j()p,j=12285815<=2729044,f(16748)M[j]=p j=13388185 else j=E p=j j=7402722 end else if 15028683>j then D,Z=j,not E h,j=Z,Z and 5873843 or 3318885 elseif j<15069900 then e,U=D,f(16561)j=Y[U]j=j and 12487037 or 6914771 else j=M and 14446521 or 9927471 end end end else if 15606492>j then if 15539163>j then if 15446999>j then u,B=j,f(16788)V=J[B]U,j=V,V and 14176689 or 486414 elseif j<15511257 then U=f(16793)D=C[p]V,Z,u,Y=f(16807),f(16787),.92,f(16499)Z=D[Z]Z=Z(D,Y,U,u,V)Y=f(16769)Z=J[Y]Y=f(16642)D=Z[Y]Y=.08 Z=D(Y)Z=f(16517)D=J[Z]U=f(16496)u={D(h,U)}Z=u[1]D,Y=not Z,u[2]j=D and 3853941 or 6241982 elseif 15532250>j then M,j={},J[f(16612)]else W=100 w=#u K=w>W B,j=K,959517 end else if j<15539931 then j,e=14010796,u h=e elseif j<15561179 then u=f(16705)j=J[u]u=j(U)Y,j=Z,u and 903195 or 5682349 else j=K j,V=b and 454669 or 3197025,b end end else if j<15788002 then if 15673054>j then B,A=V,f(16533)W=J[A]A=W(b)w=A==p j,K=w and 7773421 or 2361416,w elseif 15748321>j then j=h()j=12976524 else p=f(16513)M=J[p]p=f(16534)j=M[p]p=j j=not p j=j and 13280662 or 1133090 end else if j<15799266 then h,D,E,p,j,M,Z=nil,nil,nil,nil,J[f(16610)],{},nil elseif j<15851236 then M=f(16766)j=p[M]M={j}j=J[f(16693)]else M=f(16689)j=J[M]M=j()j,w=f(16748),4885142<5212320 M[j]=w j=7868144 end end end end else if j<16394229 then if j>16246512 then if j<16313586 then if j<16289009 then p=x[1]j=Q(4567179,{g[1];g[2],g[3],g[4],g[5];g[6],g[7];g[8]})E=x[2]M,h=E,j j=E and 16388085 or 328714 elseif 16311794>j then j=16395253<13892520 M={j}j=J[f(16600)]else p,M=15798243<5851827,f(16689)j=J[M]M=j()j=f(16748)M[j]=p j=669716 end else if j<16347123 then j=15649246<1831992 M={j}j=J[f(16719)]elseif 16383732>j then M=not p j=M and 10343228 or 316937 else Z=0 D=E>Z j,M=328714,D end end else if j<16093675 then if j<16015593 then V=f(16559)U=J[V]B=O(12341625,{u})j=3786355 V=U(B)elseif j<16030185 then e=f(16777)M=Z==e j=M and 2039870 or 10568515 elseif 16055018>j then D=h M=I()C[M]=Z e,D,Z=f(16559),nil,M Y=R(7875312,{Z})j=4354693 M=J[e]Z=c(Z)e=M(Y)else j,e,Y=5852338,nil,nil end else if j<16165101 then D=not h j=D and 9007891 or 11979118 elseif j<16220143 then Y,Z=f(16624),j e=J[Y]j,D=e and 1641522 or 578065,e else h,M,E,D=f(16528),f(16787),f(16570),.2 j=C[p]M,Z=j[M],f(16807)M=M(j,E,h,D,Z)j=C[g[2]]M=j()E=M j=not E j=j and 3931256 or 1681971 end end end else if j>16595195 then if j<16701438 then if 16638716>j then p=x[1]j=C[g[1]]Z,E,h,D,j=x[5],x[2],x[3],x[4],j and 2856535 or 12408187 elseif j<16668157 then B=Q(1957435,{u})V=f(16559)U=J[V]j=499727 V=U(B)else j=13583775 end else if j<16722431 then A=f(16512)W=J[A]A=f(16569)w=W[A]j,b=3903095,w elseif 16744447>j then j=C[g[1]]M=f(16502)M=j[M]M=M(j)j=9368350 else j=U and 11013968 or 16071147 end end else if 16480503>j then if 16401653>j then M,j={},J[f(16629)]elseif j<16428022 then j=M and 635411 or 5606059 elseif 16461559>j then E=f(16726)M=C[g[1]]E,h=M[E],f(16751)E=E(M,h)j=E and 5973686 or 222726 else K=j j,b=V and 708629 or 301577,V end else if j<16508920 then E=C[g[1]]h,j=f(16691),11530080 p=E[h]M=p elseif j<16547065 then D=f(16551)M=J[D]D=f(16623)j=M[D]M={j(h)}M,j={k(M)},J[f(16767)]else D=f(16716)h=p[D]j,D=6037688,f(16652)E=h~=D M=E end end end end end else if j>14070958 then if 14644159>j then if j<14193073 then if 14165681>j then if 14087086>j then j=b j,e=13720995,B elseif 14098351>j then Z=C[g[4]]u,U=f(16666),f(16503)Y=E[U]U=E[u]e=Z(Y,U)Z=I()C[Z]=e Y,u=j,f(16569)U=J[u]j,e=U and 8025333 or 15397334,U elseif 14133168>j then j,M=J[f(16562)],{}else j=M and 6224062 or 11425117 end else if j<14171313 then h,e=j,f(16671)Z=p[e]e=200 D=Z==e E,j=D,D and 2605135 or 708117 elseif 14179505>j then j,e=u,U j=8025333 else V,b=f(16696),f(16533)B=J[b]b=B(u)B=f(16712)D=V..b V=J[B]B=V(D)B=f(16618)V=J[B]j=V and 2608719 or 1283623 end end else if j<14580413 then if 14208178>j then p=0 j=C[g[1]]M=f(16511)M=j[M]M=M(j,p)j,M=J[f(16792)],{}elseif j<14329525 then h,E=f(16535),f(16533)M=J[E]e,p=f(16765),x[1]E=M(p)Z=J[e]e=f(16674)D=Z[e]Y,e=2,f(16578)Z=D(e,Y)M=h..Z j=E..M M={j}j=J[f(16717)]elseif 14497210>j then M=f(16502)j=C[g[1]]M=j[M]M=M(j)j=9927471 else j=C[g[1]]j=j and 11172181 or 12515198 end else if j<14618558 then p=C[g[1]]M,j=p,p and 9012499 or 14165425 elseif j<14626751 then M=f(16689)j=J[M]E=y(10465087,{p})M=j()j=f(16695)M[j]=E j=16226288 else U=f(16503)Z=C[g[4]]u=f(16666)Y=E[U]U=E[u]e=Z(Y,U)u,Y=f(16569),j Z=I()C[Z]=e U=J[u]e,j=U,U and 5529769 or 8252668 end end end else if 14815941>j then if 14784964>j then if 14696129>j then j,p=3206242,nil elseif j<14754498 then M=f(16595)j=p[M]C[g[2]]=j j=9777962 elseif 14779075>j then p=f(16765)M=J[p]D,p=f(16802),f(16594)j=M[p]E=f(16517)p=J[E]M=j(p)p=M h=p[D]D=f(16720)E=h~=D M,j=E,E and 16567290 or 6037688 else j=U and 6051513 or 1613873 end else if j<14787780 then E,j,p,M=x[2],{},x[1],1 h=j D=#p Z=D D=1 e,j=D,1146915 D=0 Y=D>e D=M-e elseif j<14801860 then U,j,Y=nil,6313665,nil else M,j=E,h j=9132311 end end else if 14880966>j then if 14818757>j then j=K and 5291681 or 1547823 elseif 14846149>j then K=f(16777)D=C[p]V,b,B,u=f(16711),1,f(16573),f(16787)u=D[u]u=u(D,V,B,b,K)V,u,M=5,f(16511),{}D=C[p]u=D[u]u=u(D,V)j=J[f(16567)]else U,E=f(16726),e u=I()U=p[U]U=U(p,Y)C[u]=U U=C[u]j=U and 16009705 or 3786355 end else if 14892743>j then j=M and 11201366 or 10936654 elseif 14895303>j then j=nil M={j}j=J[f(16725)]else j=C[g[2]]M=j()C[g[3]]=M j=C[g[4]]E=C[g[3]]p=f(16710)j[p]=E j=3538028 end end end end else if 13815206>j then if j<13503132 then if 13403801>j then if j<13297558 then j=1 M={j}j=J[f(16750)]elseif j<13340311 then D=f(16551)M=J[D]D=f(16623)j=M[D]M={j(h)}j,M=J[f(16683)],{k(M)}elseif 13377176>j then K,B,w,W,b=f(16573),f(16787),1,f(16777),f(16698)V=C[p]B,M=V[B],{}B=B(V,b,K,w,W)B=f(16511)V=C[p]B,b,j=V[B],3.5,J[f(16556)]B=B(V,b)else j,M=J[f(16679)],{}end else if j<13440666 then Y=f(16653)e=E[Y]D,j=e,7951603 elseif j<13469851 then B,M,b,V=130,1728053<5911221,140,f(16586)C[g[4]]=M e=C[g[5]]u=C[g[6]]Y=f(16557)U=u[V]V,j=f(16586),823833 e[Y]=U Y=f(16516)e=C[g[3]]u=C[g[6]]U=u[V]e[Y]=U V,Y=f(16540),f(16516)e=C[g[2]]u=J[V]V=f(16539)U=u[V]V=255 u=U(V,B,b)e[Y]=u e=C[g[7]]V,Y,U=f(16586),f(16598),11940205<12289 e[Y]=U e=C[g[8]]Y=f(16557)u=C[g[6]]U=u[V]e[Y]=U else E=1.15 M=p*E E,e,D=1,f(16644),11 j=M%E E=j h=E*D Y,M=.38,8 j=M+h h,M=j,f(16686)j=C[g[5]]Z=J[e]e=f(16604)D=Z[e]Z=D(h,h)j[M]=Z Z=.62 j=C[g[5]]M=f(16781)e=E*Y E,h=nil,nil D=Z+e j[M]=D j=15113166 end end else if 13725091>j then if 13556126>j then j=C[g[1]]j=j and 13769637 or 8573702 elseif 13620384>j then D,U,u=f(16544),f(16657),f(16795)Y={U;u}E=J[D]U={E(Y)}j,D,e,Z=14930376,U[1],U[3],U[2]elseif j<13688994 then j=M and 4402822 or 16116204 else j=V j=e and 15539675 or 13366168 end else if 13734563>j then E,U=e,f(16726)U=p[U]u=I()U=U(p,Y)C[u]=U U=C[u]j=U and 16654333 or 499727 elseif j<13754788 then cW[52],cW[41],cW[8],t,cW[90],i,cW[88],cW[23],cW[16],cW[75],cW[45]=74,65,81,234,80,255,57,216,25,81,127 z=I()cW[51],DW,cW[20],l,cW[78]=89,105,253,f(16536),108 B=c(B)cW[55],a=187,f(16536)C[z]=M e=c(e)cW[22]=192 V=c(V)cW[79],cW[14]=124,7 s=I()cW[2],jW,cW[27],cW[32],cW[36]=56,192,234,130,103 M=J[l]S,gW,n,cW[47],IW,l,cW[87],cW[26]=f(16581),231,f(16503),99,223,f(16560),69,218 j=M[l]cW[80],m,cW[42],cW[70]=26,f(16561),76,185 l=I()cW[69],cW[74],cW[30]=178,70,171 C[l]=j h=c(h)M=J[a]cW[54],cW[94],cW[86],cW[18],cW[61],cW[56],cW[77],cW[58],cW[71],o,cW[44],cW[34],cW[48],JW,cW[85],cW[82],cW[76],cW[67],cW[59],cW[29],EW,cW[83],cW[60],cW[50],cW[12],cW[19],cW[11],cW[7],cW[62],kW,a,xW,cW[66]=182,168,36,237,198,188,108,174,173,f(16668),94,134,110,209,8,0,73,143,144,189,97,15,141,93,51,237,32,22,214,128,f(16505),238,232 j=M[a]GW,cW[91],hW,cW[15],d,cW[96],cW[33],cW[65],cW[46],cW[93],P,cW[73],fW,cW[31]=183,189,155,31,f(16568),2,156,160,112,160,93978595733734,43,220,139 Y=c(Y)a=I()cW[40],cW[89],CW,cW[35],N=32,66,141,210,{d,P}P,cW[49],cW[6],cW[53],cW[43],cW[4],cW[21],cW[25],cW[1],cW[5],cW[13]={},105,9,79,89,71,244,216,106,25,3 C[a]=j MW,cW[10]=173,57 j=y(5843634,{})d,cW[81],cW[17],cW[63],cW[9],cW[68],cW[84],cW[39],cW[72],cW[57],cW[3],pW,cW[64],cW[24],cW[28]=f(16575),109,29,171,39,170,6,55,189,161,125,143,162,206,188 C[s]=j FW,cW[92],cW[37],cW[38]=189,178,111,103 X={i;t,JW;fW;jW;kW;xW;gW;FW;GW,MW,CW;pW;IW,hW,EW,DW,cW[1],cW[2];cW[3],cW[4];cW[5],cW[6];cW[7];cW[8];cW[9];cW[10],cW[11];cW[12],cW[13],cW[14];cW[15],cW[16];cW[17];cW[18];cW[19];cW[20],cW[21];cW[22],cW[23],cW[24];cW[25];cW[26],cW[27],cW[28];cW[29],cW[30],cW[31],cW[32],cW[33],cW[34],cW[35];cW[36],cW[37];cW[38];cW[39];cW[40];cW[41];cW[42];cW[43],cW[44],cW[45],cW[46];cW[47],cW[48];cW[49];cW[50],cW[51];cW[52];cW[53];cW[54];cW[55];cW[56],cW[57],cW[58];cW[59],cW[60],cW[61],cW[62],cW[63];cW[64],cW[65];cW[66],cW[67],cW[68],cW[69];cW[70];cW[71];cW[72];cW[73],cW[74],cW[75],cW[76];cW[77];cW[78];cW[79];cW[80],cW[81],cW[82];cW[83];cW[84];cW[85];cW[86];cW[87];cW[88];cW[89];cW[90];cW[91],cW[92],cW[93];cW[94]}cW[66],cW[10],cW[29],jW,EW,cW[41],cW[89],cW[31],cW[21],t,cW[27],cW[90],cW[65],cW[76],cW[70],cW[35],DW,cW[51],IW,cW[94],cW[28],cW[15],cW[26],cW[24],cW[32],cW[9],cW[77],cW[19],cW[69],cW[2],cW[60],cW[13],kW,hW,cW[59],JW,cW[12],CW,cW[67],cW[53],cW[83],cW[81],cW[85],cW[25],cW[50],i,cW[33]=4,184,41,f(16734),238,141,47,30,72,144,55,95,49,236,52,251,242,202,26,28,121,146,39,75,24,188,235,112,37,197,4,134,f(16757),168,8,f(16653),147,0,6,63,139,134,165,35,194,f(16666),31 fW,cW[56]={jW,kW},47 M,FW,cW[11],cW[78]={[S]=o,[m]=N;[d]=P,[n]=X;[i]=t,[JW]=fW},116,148,231 fW,cW[79],cW[91],cW[92],cW[43],n,cW[88],cW[45],gW,cW[54],kW,N,X,cW[8],cW[80],cW[20],cW[17],cW[38],cW[68]=76,242,36,58,161,1.1432693441784e+014,190,171,123,62,53,f(16561),f(16761),229,134,126,100,248,82 Z=c(Z)cW[7],cW[52],cW[46],cW[47],o,P,cW[39],cW[93],cW[55],cW[5],cW[14],cW[18]=252,201,232,237,f(16581),f(16531),210,39,32,210,148,114 d,cW[84],GW,cW[57],cW[61],cW[6],t,m,cW[44],cW[42],cW[74],cW[82],cW[3],cW[62],i,cW[1],cW[73],cW[40],cW[30],cW[95],cW[64],cW[49],pW={P;n},154,16,19,6,142,66,f(16758),170,222,219,252,133,99,10765288803,244,199,132,10,30,60,222,30 P,cW[23],cW[58],cW[34],cW[72],cW[63],cW[87],jW,xW,n,JW,cW[16],cW[71],cW[86],cW[37]=f(16575),85,30,243,195,56,166,79,119,{X;i},69,108,220,184,242 X,cW[22],cW[48],cW[75],cW[4],w,MW,cW[36]=f(16503),67,210,141,206,nil,8,161 i={t,JW,fW,jW,kW,xW,gW;FW,GW,MW,CW;pW,IW,hW;EW,DW,cW[1];cW[2],cW[3];cW[4],cW[5];cW[6],cW[7];cW[8],cW[9],cW[10];cW[11],cW[12];cW[13];cW[14],cW[15],cW[16];cW[17];cW[18],cW[19];cW[20];cW[21],cW[22],cW[23];cW[24],cW[25],cW[26],cW[27],cW[28];cW[29],cW[30];cW[31],cW[32];cW[33],cW[34],cW[35];cW[36];cW[37],cW[38],cW[39],cW[40];cW[41];cW[42],cW[43];cW[44];cW[45],cW[46],cW[47],cW[48];cW[49];cW[50];cW[51];cW[52],cW[53],cW[54],cW[55],cW[56];cW[57],cW[58];cW[59];cW[60];cW[61];cW[62],cW[63],cW[64],cW[65];cW[66];cW[67];cW[68];cW[69];cW[70],cW[71];cW[72];cW[73],cW[74];cW[75];cW[76],cW[77],cW[78];cW[79],cW[80],cW[81],cW[82];cW[83];cW[84],cW[85];cW[86];cW[87],cW[88],cW[89],cW[90],cW[91];cW[92];cW[93],cW[94],cW[95],cW[96]}cW[44],cW[38],JW,fW,cW[90],cW[95],cW[14],cW[32],cW[65],cW[62],t,cW[86],cW[67],cW[73],cW[92],cW[81],GW,cW[15],cW[7],cW[36],cW[94],xW,cW[9],cW[60],cW[93],cW[74],cW[46],kW,gW=72,155,35,f(16653),61,188,63,167,215,129,f(16666),26,164,161,84,96,235,63,21,130,190,f(16662),26,161,185,185,82,f(16763),f(16523)jW={kW,xW,gW}D=c(D)cW[27],cW[91],cW[20],cW[23],cW[55],DW,cW[70],cW[82],S,cW[3],gW,cW[6],cW[16]=220,70,233,248,79,151,150,30,{[o]=m,[N]=d;[P]=n;[X]=i,[t]=JW,[fW]=jW},110,140,123,11 u=c(u)cW[76],cW[31],cW[51],cW[57],cW[1],cW[50],cW[11],cW[39],cW[30],d,cW[96],cW[89],MW,cW[78],pW,cW[54],hW,cW[84],cW[40],cW[21],cW[2],cW[41],m,cW[19],cW[77],cW[83],cW[28],cW[8],cW[12],cW[37],cW[48],cW[29],cW[61],cW[63],xW,cW[85],E,cW[68],cW[49],cW[43],cW[13],cW[71],cW[79],cW[34],EW,cW[10],cW[64],n,cW[24],cW[42],X,cW[80],cW[25],cW[59],cW[22],cW[52],kW,cW[72]=66,161,109,188,157,99,35,99,176,f(16561),164,73,185,69,169,86,131,4,123,233,109,59,f(16581),25,85,105,222,21,61,214,124,238,144,218,220,11,nil,236,120,69,36,190,80,134,195,85,218,f(16806),252,36,94073499984480,96,212,166,225,82,216,165 P,cW[18]={n,X},29 U=c(U)cW[53],cW[58],i,jW,cW[69],cW[47],n,FW,IW,CW,cW[88],cW[5],fW,cW[26],cW[87],JW,N,cW[75],cW[45],cW[35],cW[4],t,cW[17],cW[56]=92,191,f(16597),213,139,3,f(16575),146,137,179,24,121,238,202,4,251,f(16550),47,93,152,60,10780708770,3,68 X,cW[33],cW[66]={i,t},183,166 t={JW,fW,jW,kW,xW;gW,FW,GW,MW,CW;pW,IW;hW;EW;DW,cW[1];cW[2],cW[3],cW[4],cW[5];cW[6],cW[7],cW[8];cW[9],cW[10],cW[11],cW[12];cW[13];cW[14],cW[15];cW[16],cW[17],cW[18],cW[19];cW[20];cW[21];cW[22],cW[23];cW[24];cW[25],cW[26];cW[27],cW[28],cW[29];cW[30],cW[31];cW[32],cW[33];cW[34];cW[35],cW[36],cW[37],cW[38],cW[39],cW[40],cW[41];cW[42];cW[43];cW[44];cW[45];cW[46];cW[47];cW[48],cW[49],cW[50],cW[51];cW[52],cW[53];cW[54];cW[55],cW[56],cW[57],cW[58],cW[59],cW[60],cW[61],cW[62];cW[63];cW[64],cW[65];cW[66];cW[67],cW[68],cW[69],cW[70];cW[71],cW[72];cW[73];cW[74];cW[75],cW[76];cW[77];cW[78],cW[79],cW[80],cW[81],cW[82],cW[83];cW[84],cW[85],cW[86],cW[87];cW[88],cW[89];cW[90],cW[91],cW[92],cW[93],cW[94];cW[95];cW[96]}jW,fW,gW,JW,xW=f(16653),140,f(16774),f(16666),f(16593)kW,i={xW;gW},f(16503)o={[m]=N,[d]=P;[n]=X;[i]=t,[JW]=fW;[jW]=kW}b=c(b)j={M;S;o}o=I()S=I()N=f(16769)m=I()C[S]=j j=O(14052269,{l;a;S})C[o]=j j=R(5074075,{A,z;T,W,ZW})C[m]=j z=c(z)S=c(S)T=c(T)K=c(K)M=J[N]N=f(16627)j=M[N]A=c(A)N=L(445965,{m,o,l;s})s=c(s)W=c(W)l=c(l)a=c(a)o=c(o)m=c(m)M=j(N)M,j={},J[f(16656)]ZW=c(ZW)else b,U,D=f(16745),f(16566),f(16797)j=C[g[1]]w,e,V,Z,B,E=f(16533),f(16790),f(16613),f(16675),f(16648),f(16722)h=C[g[2]]K=J[w]W=C[g[3]]w=K(W)u=f(16608)Y={[U]=u;[V]=B;[b]=w}p={[E]=h;[D]=Z;[e]=Y}M=j(p)p=M M,j=p,p and 14165937 or 12466557 end end end else if j<14013612 then if j<13970090 then if 13901992>j then j=M and 14100911 or 3682416 elseif j<13948330 then E=1 j=C[g[5]]M=f(16781)j[M]=E j=15113166 elseif 13958826>j then j,B=K,b j=5482151 else M=C[g[1]]j=not M j=j and 3779187 or 15525850 end else if j<13988011 then j=11169621<3185762 M={j}j=J[f(16527)]elseif j<14005420 then A,j=f(16737),6915283 W=J[A]A=f(16569)w=W[A]b=w else Y=c(Y)U=nil Z=c(Z)D,j,u=nil,15496665,nil end end else if j>14049709 then if j<14052525 then M=f(16533)j=J[M]p=C[g[1]]M=j(p)p=M M=f(16533)j=J[M]E=C[g[2]]M=j(E)E=M M=f(16544)j=J[M]Z=C[g[3]]e={j(Z)}M,D,j=e[1],e[3],5852338 Z,h=M,e[2]elseif 14058157>j then D=f(16803)E=C[g[2]]h=f(16650)h,j=E[h],8028405 h=h(E,D)p=h else j=9337629 end else if 14024876>j then V=j B=C[g[2]]u,j=B,B and 9218329 or 8536837 elseif j<14040237 then j,p=8573702,nil else B=C[g[2]]u,V=B,j j=B and 11982190 or 4809363 end end end end end end end end end j=#F return k(M)end,0,function(J,f)local k=E(f)local x=function()return j(J,{},f,k)end return x end,function(J)for f=1,#J,1 do p[J[f]]=1+p[J[f]]end if x then local j=x(true)local k=F(j)k[f(16664)],k[f(16670)],k[f(16736)]=J,D,function()return-4184576 end return j else return g({},{[f(16670)]=D;[f(16664)]=J,[f(16736)]=function()return-4184576 end})end end,function(J,f)local k=E(f)local x=function(x,g)return j(J,{x,g},f,k)end return x end,function(J,f)local k=E(f)local x=function(x)return j(J,{x},f,k)end return x end,{},function(J,f)local k=E(f)local x=function(...)return j(J,{...},f,k)end return x end,function(J)local f,j=1,J[1]while j do p[j],f=p[j]-1,1+f if 0==p[j]then p[j],C[j]=nil,nil end j=J[f]end end,function()h=h+1 p[h]=1 return h end,function(J,f)local k=E(f)local x=function(x,g,F,G)return j(J,{x;g,F,G},f,k)end return x end,function(J,f)local k=E(f)local x=function(x,g,F)return j(J,{x;g,F},f,k)end return x end,function(J,f)local k=E(f)local x=function(x,g,F,G,M,C,p)return j(J,{x,g;F;G;M;C,p},f,k)end return x end,{},function(J,f)local k=E(f)local x=function(x,g,F,G,M)return j(J,{x,g;F,G,M},f,k)end return x end,function(J,f)local k=E(f)local x=function(x,g,F,G,M,C)return j(J,{x,g;F;G,M;C},f,k)end return x end,function(J)p[J]=p[J]-1 if p[J]==0 then p[J],C[J]=nil,nil end end return(Z(3952248,{}))(k(M))end)(getmetatable,unpack or table[f(16714)],select,getfenv and getfenv()or _ENV,newproxy,{...},setmetatable)end)(...)
+if getgenv and getgenv().SIXVD_LOADER_ACTIVE then
+    return
+end
+if getgenv then
+    getgenv().SIXVD_LOADER_ACTIVE = true
+end
+
+local Players = game:GetService("Players")
+local TweenService = game:GetService("TweenService")
+local CoreGui = game:GetService("CoreGui")
+local GuiService = game:GetService("GuiService")
+local RunService = game:GetService("RunService")
+
+local LocalPlayer = Players.LocalPlayer or Players.PlayerAdded:Wait()
+local CurrentPlaceId = game.PlaceId
+local CurrentGameId = game.GameId
+
+local function _decodeUrl(byteTable, key)
+    local chars = {}
+    for i = 1, #byteTable do
+        chars[i] = string.char(bit32.bxor(byteTable[i], (key + i * 7) % 256))
+    end
+    return table.concat(chars)
+end
+
+local GameRegistry = {
+    {
+        Name = "Violence District",
+        PlaceIds = {"93978595733734", 93978595733734},
+        UniverseIds = {},
+        EncryptedUrl = {0x8C, 0x9F, 0x86, 0x89, 0x73, 0x3D, 0x21, 0x3A, 0x6E, 0x42, 0x5A, 0x58, 0x5C, 0x12, 0x24, 0x2C, 0x3A, 0x3F, 0x4F, 0x08, 0x14, 0x44, 0x46, 0xAB, 0xE2, 0xF2, 0xEE, 0xD5, 0xC0, 0xCE, 0xD8, 0xD2, 0xAA, 0xA8, 0xBA, 0xB8, 0x8E, 0x89, 0x8F, 0x85, 0x9D, 0x6D, 0x6D, 0x3F, 0x6F, 0x70, 0x54, 0x46, 0x51, 0x49, 0x31, 0x67, 0x34, 0x32, 0x28, 0x4A, 0x53, 0x14, 0x1B, 0xEC, 0xED, 0xB2, 0xAF, 0xAE, 0x9D, 0x9C, 0x8A, 0x8C, 0xF9, 0xF2, 0xF9, 0xE6, 0xEF, 0xD4, 0xD9, 0xC5, 0xDE, 0x8B, 0x69, 0x66, 0x71, 0x75, 0x1F, 0x7A, 0x79, 0x6F, 0x76, 0x10, 0x0E, 0x7E, 0x11, 0x24, 0x3A, 0x21, 0x33, 0x31, 0xA9, 0xD8, 0xD7, 0xDA, 0xF5, 0xF5, 0xEB, 0x98, 0xEA, 0xF7, 0xE7, 0xE8, 0xE1, 0xED, 0xD7},
+        Key = 0xDD,
+        LocalFiles = {"dist/ViolenceDistrictUI.lua", "ViolenceDistrictUI.lua"},
+    },
+    {
+        Name = "Break and Steal an Egg",
+        PlaceIds = {"114326934417838", 114326934417838},
+        UniverseIds = {"10765288803", 10765288803},
+        EncryptedUrl = {0x0B, 0x1E, 0x05, 0x08, 0x0C, 0xBC, 0xA2, 0xBB, 0xE9, 0xC3, 0xD9, 0xD9, 0xD3, 0x93, 0xA7, 0xAD, 0xBD, 0xBE, 0xCC, 0x89, 0x8B, 0xC5, 0xC5, 0x2A, 0x65, 0x73, 0x6D, 0x54, 0x4F, 0x4F, 0x5B, 0x53, 0x2D, 0x29, 0x39, 0x39, 0x31, 0x08, 0x0C, 0x04, 0x1A, 0xEC, 0xEE, 0xBE, 0xE0, 0xF1, 0xD7, 0xC7, 0xD6, 0xC8, 0xB2, 0xE6, 0xAB, 0xB3, 0xAB, 0xCB, 0xD4, 0x95, 0x98, 0x6D, 0x62, 0x33, 0x24, 0x2D, 0x17, 0x19, 0x03, 0x0E, 0x06, 0x75, 0x79, 0x60, 0x6A, 0x55, 0x51, 0x43, 0x4F, 0x58, 0xF1, 0xE3, 0xF8, 0xFF, 0xCF, 0x95, 0xFC, 0xFF, 0xE5, 0x8C, 0x9E, 0x90, 0xF4, 0xAB, 0xA2, 0xBC, 0xBB, 0xB9, 0x4F, 0x27, 0x42, 0x5D, 0x5C, 0x73, 0x7F, 0x71, 0x16, 0x14, 0x7D, 0x7D, 0x6E, 0x67, 0x57, 0x5D},
+        Key = 0x5C,
+        LocalFiles = {"break and steal an egg.lua", "break and steal an egg.obfuscated.lua", "egg.lua"},
+    },
+    {
+        Name = "Saimai Town",
+        PlaceIds = {"94073499984480", 94073499984480, "122242969716090", 122242969716090},
+        UniverseIds = {"10780708770", 10780708770, "10784912975", 10784912975},
+        EncryptedUrl = {0x85, 0x80, 0x8F, 0x72, 0x7A, 0x2A, 0x38, 0x31, 0x57, 0x4D, 0x43, 0x53, 0x25, 0x65, 0x2D, 0x37, 0x33, 0x00, 0x46, 0x13, 0x1D, 0xB3, 0xBF, 0xA0, 0xFB, 0xFD, 0xD7, 0xDE, 0xD9, 0xD9, 0xD1, 0xA9, 0xA3, 0xB7, 0xB3, 0x83, 0x87, 0x9E, 0x96, 0x8E, 0x64, 0x62, 0x74, 0x34, 0x56, 0x47, 0x5D, 0x5D, 0x58, 0x36, 0x38, 0x7C, 0x3D, 0x05, 0x11, 0x41, 0x4A, 0x1B, 0xE2, 0xE7, 0xF4, 0xA5, 0xA6, 0x92, 0x9D, 0x83, 0x88, 0xF6, 0xF0, 0xE9, 0xEE, 0xE6, 0xD1, 0xD8, 0xCB, 0xCA, 0x27, 0x7C, 0x60, 0x7D, 0x78, 0x4A, 0x16, 0x61, 0x70, 0x18, 0x0F, 0x1B, 0x17, 0x71, 0x28, 0x2F, 0x23, 0x36, 0x3A, 0xCA, 0xA0, 0xC7, 0xDE, 0xE1, 0xFC, 0xE2, 0xF2, 0x93, 0x93, 0xF8, 0xFE, 0xE3, 0xD8, 0xDA, 0xDE},
+        Key = 0xE6,
+        LocalFiles = {"SaimaiTown/SaimaiExecute.lua", "SaimaiExecute.lua"},
+    },
+}
+
+local function findGameProfile()
+    local strPlaceId = tostring(CurrentPlaceId)
+    local strGameId = tostring(CurrentGameId)
+
+    for _, profile in ipairs(GameRegistry) do
+        if profile.PlaceIds then
+            for _, pid in ipairs(profile.PlaceIds) do
+                if tostring(pid) == strPlaceId or pid == CurrentPlaceId then
+                    return profile
+                end
+            end
+        end
+        if profile.UniverseIds and CurrentGameId and CurrentGameId > 0 then
+            for _, uid in ipairs(profile.UniverseIds) do
+                if tostring(uid) == strGameId or uid == CurrentGameId then
+                    return profile
+                end
+            end
+        end
+    end
+    return nil
+end
+
+local function createLoaderUI()
+    local parentGui
+    if gethui then
+        local ok, hui = pcall(gethui)
+        if ok and hui then
+            parentGui = hui
+        end
+    end
+    if not parentGui then
+        if CoreGui:FindFirstChild("RobloxGui") then
+            parentGui = CoreGui
+        else
+            parentGui = LocalPlayer:WaitForChild("PlayerGui")
+        end
+    end
+
+    for _, oldName in ipairs({"SBB_Loader", "SixVDLoaderNotification"}) do
+        local existing = parentGui:FindFirstChild(oldName)
+        if existing then
+            pcall(function() existing:Destroy() end)
+        end
+    end
+
+    local Palette = {
+        Bg = Color3.fromRGB(8, 9, 13),
+        Header = Color3.fromRGB(14, 16, 24),
+        Stroke = Color3.fromRGB(36, 40, 58),
+        Track = Color3.fromRGB(22, 25, 36),
+        Accent = Color3.fromRGB(255, 46, 77),
+        AccentDim = Color3.fromRGB(200, 25, 52),
+        Text = Color3.fromRGB(255, 255, 255),
+        TextMuted = Color3.fromRGB(138, 144, 165),
+        Success = Color3.fromRGB(0, 230, 118),
+        Error = Color3.fromRGB(255, 51, 68),
+    }
+
+    local function applyBrandFont(lbl, fallbackEnum, weight)
+        lbl.Font = fallbackEnum
+        pcall(function()
+            lbl.FontFace = Font.new("rbxasset://fonts/families/GothamSSm.json", weight)
+        end)
+    end
+
+    local ScreenGui = Instance.new("ScreenGui")
+    ScreenGui.Name = "SBB_Loader"
+    ScreenGui.ResetOnSpawn = false
+    ScreenGui.ZIndexBehavior = Enum.ZIndexBehavior.Sibling
+    ScreenGui.DisplayOrder = 1000000
+    ScreenGui.IgnoreGuiInset = true
+    ScreenGui.Parent = parentGui
+
+    local topInset = 36
+    pcall(function()
+        local inset = GuiService:GetGuiInset()
+        if inset and inset.Y then
+            topInset = inset.Y
+        end
+    end)
+    local targetY = math.max(topInset + 12, 18)
+
+    local CardHost = Instance.new("CanvasGroup")
+    CardHost.Name = "CardHost"
+    CardHost.AnchorPoint = Vector2.new(0.5, 0)
+    CardHost.Size = UDim2.fromOffset(320, 72)
+    CardHost.Position = UDim2.new(0.5, 0, 0, targetY - 16)
+    CardHost.BackgroundTransparency = 1
+    CardHost.GroupTransparency = 1
+    CardHost.BorderSizePixel = 0
+    CardHost.Parent = ScreenGui
+
+    local HostScale = Instance.new("UIScale")
+    HostScale.Parent = CardHost
+
+    local function getBaseScale()
+        local cam = workspace.CurrentCamera
+        if not cam then return 1 end
+        local vp = cam.ViewportSize
+        if vp.X <= 0 then return 1 end
+        return math.clamp((vp.X - 24) / 320, 0.74, 1)
+    end
+
+    local baseScale = getBaseScale()
+    HostScale.Scale = baseScale * 0.96
+
+    local Card = Instance.new("Frame")
+    Card.Name = "Card"
+    Card.Size = UDim2.new(1, -4, 1, -4)
+    Card.Position = UDim2.fromOffset(2, 2)
+    Card.BackgroundColor3 = Palette.Header
+    Card.BorderSizePixel = 0
+    Card.ClipsDescendants = true
+    Card.Parent = CardHost
+    Instance.new("UICorner", Card).CornerRadius = UDim.new(0, 12)
+
+    local SurfaceGrad = Instance.new("UIGradient")
+    SurfaceGrad.Rotation = 135
+    SurfaceGrad.Color = ColorSequence.new({
+        ColorSequenceKeypoint.new(0, Palette.Header),
+        ColorSequenceKeypoint.new(0.65, Palette.Bg),
+        ColorSequenceKeypoint.new(1, Palette.Bg),
+    })
+    SurfaceGrad.Parent = Card
+
+    local CardStroke = Instance.new("UIStroke")
+    CardStroke.Color = Color3.fromRGB(255, 255, 255)
+    CardStroke.Thickness = 1.1
+    CardStroke.Transparency = 0.25
+    CardStroke.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+    CardStroke.Parent = Card
+
+    local StrokeGrad = Instance.new("UIGradient")
+    StrokeGrad.Rotation = 20
+    StrokeGrad.Color = ColorSequence.new({
+        ColorSequenceKeypoint.new(0, Palette.Stroke),
+        ColorSequenceKeypoint.new(0.43, Palette.Stroke),
+        ColorSequenceKeypoint.new(0.5, Palette.Accent),
+        ColorSequenceKeypoint.new(0.57, Palette.Stroke),
+        ColorSequenceKeypoint.new(1, Palette.Stroke),
+    })
+    StrokeGrad.Parent = CardStroke
+
+    local TopSheen = Instance.new("Frame")
+    TopSheen.Name = "TopSheen"
+    TopSheen.AnchorPoint = Vector2.new(0.5, 0)
+    TopSheen.Position = UDim2.new(0.5, 0, 0, 0)
+    TopSheen.Size = UDim2.new(1, -24, 0, 1)
+    TopSheen.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+    TopSheen.BackgroundTransparency = 0.88
+    TopSheen.BorderSizePixel = 0
+    TopSheen.Parent = Card
+    local TopSheenGrad = Instance.new("UIGradient", TopSheen)
+    TopSheenGrad.Transparency = NumberSequence.new({
+        NumberSequenceKeypoint.new(0, 1),
+        NumberSequenceKeypoint.new(0.5, 0),
+        NumberSequenceKeypoint.new(1, 1),
+    })
+
+    local TopRow = Instance.new("Frame")
+    TopRow.Name = "TopRow"
+    TopRow.Position = UDim2.fromOffset(14, 11)
+    TopRow.Size = UDim2.new(1, -28, 0, 18)
+    TopRow.BackgroundTransparency = 1
+    TopRow.Parent = Card
+
+    local PulseRing = Instance.new("Frame")
+    PulseRing.Name = "PulseRing"
+    PulseRing.AnchorPoint = Vector2.new(0.5, 0.5)
+    PulseRing.Position = UDim2.new(0, 5, 0.5, 0)
+    PulseRing.Size = UDim2.fromOffset(14, 14)
+    PulseRing.BackgroundColor3 = Palette.Accent
+    PulseRing.BackgroundTransparency = 0.72
+    PulseRing.BorderSizePixel = 0
+    PulseRing.Parent = TopRow
+    Instance.new("UICorner", PulseRing).CornerRadius = UDim.new(1, 0)
+
+    local StatusDot = Instance.new("Frame")
+    StatusDot.Name = "StatusDot"
+    StatusDot.AnchorPoint = Vector2.new(0.5, 0.5)
+    StatusDot.Position = UDim2.new(0, 5, 0.5, 0)
+    StatusDot.Size = UDim2.fromOffset(7, 7)
+    StatusDot.BackgroundColor3 = Palette.Accent
+    StatusDot.BorderSizePixel = 0
+    StatusDot.ZIndex = 2
+    StatusDot.Parent = TopRow
+    Instance.new("UICorner", StatusDot).CornerRadius = UDim.new(1, 0)
+
+    local BrandText = Instance.new("TextLabel")
+    BrandText.Name = "Brand"
+    BrandText.RichText = true
+    BrandText.Position = UDim2.fromOffset(18, 0)
+    BrandText.Size = UDim2.new(1, -80, 1, 0)
+    BrandText.BackgroundTransparency = 1
+    applyBrandFont(BrandText, Enum.Font.GothamBold, Enum.FontWeight.Heavy)
+    BrandText.Text = '<b><font color="#ff2e4d">SBB</font> Hub</b>'
+    BrandText.TextColor3 = Palette.Text
+    BrandText.TextSize = 12
+    BrandText.TextXAlignment = Enum.TextXAlignment.Left
+    BrandText.TextTruncate = Enum.TextTruncate.AtEnd
+    BrandText.Parent = TopRow
+
+    local StateBadge = Instance.new("TextLabel")
+    StateBadge.Name = "StateBadge"
+    StateBadge.Position = UDim2.new(1, -60, 0, 0)
+    StateBadge.Size = UDim2.fromOffset(60, 18)
+    StateBadge.BackgroundTransparency = 1
+    applyBrandFont(StateBadge, Enum.Font.GothamSemibold, Enum.FontWeight.SemiBold)
+    StateBadge.Text = "Checking"
+    StateBadge.TextColor3 = Palette.TextMuted
+    StateBadge.TextSize = 10
+    StateBadge.TextXAlignment = Enum.TextXAlignment.Right
+    StateBadge.Parent = TopRow
+
+    local Status = Instance.new("TextLabel")
+    Status.Name = "Status"
+    Status.Position = UDim2.fromOffset(32, 31)
+    Status.Size = UDim2.new(1, -46, 0, 16)
+    Status.BackgroundTransparency = 1
+    applyBrandFont(Status, Enum.Font.GothamMedium, Enum.FontWeight.Medium)
+    Status.Text = "Detecting experience..."
+    Status.TextColor3 = Palette.TextMuted
+    Status.TextSize = 11
+    Status.TextXAlignment = Enum.TextXAlignment.Left
+    Status.TextTruncate = Enum.TextTruncate.AtEnd
+    Status.Parent = Card
+
+    local ProgressTrack = Instance.new("Frame")
+    ProgressTrack.Name = "ProgressTrack"
+    ProgressTrack.Size = UDim2.new(1, -28, 0, 3)
+    ProgressTrack.Position = UDim2.new(0, 14, 1, -11)
+    ProgressTrack.BackgroundColor3 = Palette.Track
+    ProgressTrack.BorderSizePixel = 0
+    ProgressTrack.ClipsDescendants = true
+    ProgressTrack.Parent = Card
+    Instance.new("UICorner", ProgressTrack).CornerRadius = UDim.new(1, 0)
+
+    local ProgressBar = Instance.new("Frame")
+    ProgressBar.Name = "ProgressBar"
+    ProgressBar.Size = UDim2.new(0.08, 0, 1, 0)
+    ProgressBar.BackgroundColor3 = Palette.Accent
+    ProgressBar.BorderSizePixel = 0
+    ProgressBar.Parent = ProgressTrack
+    Instance.new("UICorner", ProgressBar).CornerRadius = UDim.new(1, 0)
+
+    local BarGrad = Instance.new("UIGradient")
+    BarGrad.Color = ColorSequence.new({
+        ColorSequenceKeypoint.new(0, Palette.AccentDim),
+        ColorSequenceKeypoint.new(0.85, Palette.Accent),
+        ColorSequenceKeypoint.new(1, Color3.fromRGB(255, 130, 150)),
+    })
+    BarGrad.Parent = ProgressBar
+
+    TweenService:Create(CardHost, TweenInfo.new(0.32, Enum.EasingStyle.Quint, Enum.EasingDirection.Out), {
+        Position = UDim2.new(0.5, 0, 0, targetY),
+        GroupTransparency = 0,
+    }):Play()
+    TweenService:Create(HostScale, TweenInfo.new(0.32, Enum.EasingStyle.Quint, Enum.EasingDirection.Out), {
+        Scale = baseScale,
+    }):Play()
+
+    local isDismissed = false
+    local isTerminal = false
+    local startClock = os.clock()
+    local conns = {}
+
+    table.insert(conns, RunService.RenderStepped:Connect(function()
+        if isDismissed then return end
+        local elapsed = os.clock() - startClock
+        StrokeGrad.Rotation = (20 + elapsed * 80) % 360
+        if not isTerminal then
+            local wave = (elapsed * 1.15) % 1
+            local ringSize = 8 + wave * 11
+            PulseRing.Size = UDim2.fromOffset(ringSize, ringSize)
+            PulseRing.BackgroundTransparency = 0.62 + wave * 0.38
+        else
+            PulseRing.BackgroundTransparency = 1
+        end
+    end))
+
+    if workspace.CurrentCamera then
+        table.insert(conns, workspace.CurrentCamera:GetPropertyChangedSignal("ViewportSize"):Connect(function()
+            if not isDismissed then
+                baseScale = getBaseScale()
+                HostScale.Scale = baseScale
+            end
+        end))
+    end
+
+    local uiController = {}
+
+    function uiController:SetGame(gameName)
+        if isDismissed or not gameName or gameName == "" then return end
+        local safeName = tostring(gameName):gsub("&", "&amp;"):gsub("<", "&lt;"):gsub(">", "&gt;")
+        BrandText.Text = string.format(
+            '<b><font color="#ff2e4d">SBB</font> Hub</b><font color="#4e556e">  ·  </font><font color="#a4abc2">%s</font>',
+            safeName
+        )
+    end
+
+    function uiController:SetState(text, badgeText, progressPercent, stateKind)
+        if isDismissed then return end
+        if text then
+            Status.Text = text
+        end
+        if badgeText then
+            StateBadge.Text = badgeText
+        end
+        if stateKind == "success" then
+            isTerminal = true
+            StatusDot.BackgroundColor3 = Palette.Success
+            StateBadge.TextColor3 = Palette.Success
+            Status.TextColor3 = Color3.fromRGB(185, 238, 208)
+            BarGrad.Enabled = false
+            ProgressBar.BackgroundColor3 = Palette.Success
+        elseif stateKind == "error" then
+            isTerminal = true
+            StatusDot.BackgroundColor3 = Palette.Error
+            StateBadge.TextColor3 = Palette.Error
+            Status.TextColor3 = Color3.fromRGB(255, 130, 140)
+            BarGrad.Enabled = false
+            ProgressBar.BackgroundColor3 = Palette.Error
+        else
+            StatusDot.BackgroundColor3 = Palette.Accent
+            StateBadge.TextColor3 = Palette.TextMuted
+            Status.TextColor3 = Palette.TextMuted
+            BarGrad.Enabled = true
+            ProgressBar.BackgroundColor3 = Palette.Accent
+        end
+        if progressPercent then
+            TweenService:Create(ProgressBar, TweenInfo.new(0.28, Enum.EasingStyle.Quad, Enum.EasingDirection.Out), {
+                Size = UDim2.new(math.clamp(progressPercent, 0, 1), 0, 1, 0)
+            }):Play()
+        end
+    end
+
+    function uiController:Dismiss(delayTime)
+        local function performDismiss()
+            if isDismissed then return end
+            isDismissed = true
+            for _, c in ipairs(conns) do
+                pcall(function() c:Disconnect() end)
+            end
+            if getgenv then
+                getgenv().SIXVD_DISMISS_LOADER = nil
+            end
+            local exitTw = TweenService:Create(CardHost, TweenInfo.new(0.24, Enum.EasingStyle.Quart, Enum.EasingDirection.InOut), {
+                Position = UDim2.new(0.5, 0, 0, targetY - 12),
+                GroupTransparency = 1,
+            })
+            TweenService:Create(HostScale, TweenInfo.new(0.24, Enum.EasingStyle.Quart, Enum.EasingDirection.InOut), {
+                Scale = baseScale * 0.96,
+            }):Play()
+            exitTw:Play()
+            exitTw.Completed:Connect(function()
+                if ScreenGui and ScreenGui.Parent then
+                    ScreenGui:Destroy()
+                end
+                if getgenv then
+                    getgenv().SIXVD_LOADER_ACTIVE = false
+                end
+            end)
+            task.delay(0.3, function()
+                if ScreenGui and ScreenGui.Parent then
+                    ScreenGui:Destroy()
+                end
+                if getgenv then
+                    getgenv().SIXVD_LOADER_ACTIVE = false
+                end
+            end)
+        end
+
+        if delayTime and delayTime > 0 then
+            task.delay(delayTime, performDismiss)
+        else
+            performDismiss()
+        end
+    end
+
+    return uiController
+end
+
+task.spawn(function()
+    local ui = createLoaderUI()
+    if getgenv then
+        getgenv().SIXVD_DISMISS_LOADER = function()
+            ui:Dismiss(0)
+        end
+    end
+
+    ui:SetState("Detecting experience...", "Checking", 0.2, "loading")
+    local targetProfile = findGameProfile()
+
+    if not targetProfile then
+        ui:SetState("Unsupported experience · PlaceId copied", "Failed", 1.0, "error")
+
+        if setclipboard then
+            pcall(function()
+                setclipboard(tostring(CurrentPlaceId))
+            end)
+        end
+        ui:Dismiss(3.5)
+        return
+    end
+
+    ui:SetGame(targetProfile.Name)
+    ui:SetState("Preparing script...", "Loading", 0.45, "loading")
+
+    local scriptCode = nil
+
+    if isfile and readfile and targetProfile.LocalFiles then
+        for _, fileName in ipairs(targetProfile.LocalFiles) do
+            if isfile(fileName) then
+                local ok, content = pcall(readfile, fileName)
+                if ok and content and #content > 100 then
+                    scriptCode = content
+                    break
+                end
+            end
+        end
+    end
+
+    if not scriptCode then
+        ui:SetState("Fetching latest script...", "Loading", 0.68, "loading")
+
+        local function checkIntegrity()
+            if iscclosure and islclosure then
+                if not iscclosure(loadstring) or islclosure(loadstring) then return false end
+            end
+            if debug and debug.getinfo then
+                local info = debug.getinfo(loadstring)
+                if info.what ~= "C" and info.source ~= "=[C]" then return false end
+            end
+            return true
+        end
+
+        if not checkIntegrity() then
+            ui:SetState("Integrity check failed", "Failed", 1.0, "error")
+            ui:Dismiss(3.5)
+            return
+        end
+
+        local targetUrl = _decodeUrl(targetProfile.EncryptedUrl, targetProfile.Key)
+        local httpReq = request or http_request or (syn and syn.request) or (http and http.request)
+
+        local ok, fetched = pcall(function()
+            if httpReq then
+                local res = httpReq({
+                    Url = targetUrl,
+                    Method = "GET",
+                    Headers = {
+                        ["User-Agent"] = "SixHub-Kernel-Client/1.0",
+                        ["X-SixHub-Token"] = "SIXHUB-KERNEL-SECURE-V4-9921",
+                        ["X-SixHub-Game"] = tostring(CurrentPlaceId)
+                    }
+                })
+                if res and res.StatusCode == 200 and res.Body and #res.Body > 100 then
+                    return res.Body
+                end
+            end
+            return game:HttpGet(targetUrl, true)
+        end)
+
+        if ok and fetched and #fetched > 100 then
+            scriptCode = fetched
+        else
+            ui:SetState("Connection failed — check network", "Failed", 1.0, "error")
+            ui:Dismiss(3.5)
+            return
+        end
+    end
+
+    ui:SetState("Starting hub...", "Starting", 0.92, "loading")
+    task.wait(0.08)
+
+    local compiled, compileErr = loadstring(scriptCode, "@SBB_Main")
+    if not compiled then
+        local msg = string.format(
+            "[SBB Debug] Compile failed | bytes=%d | head=%s | err=%s",
+            #tostring(scriptCode),
+            tostring(scriptCode):sub(1, 60):gsub("[\r\n]", " "),
+            tostring(compileErr)
+        )
+        warn(msg)
+        if setclipboard then pcall(setclipboard, msg) end
+        ui:SetState("Compile error (copied)", "Failed", 1.0, "error")
+        ui:Dismiss(5)
+        return
+    end
+
+    local execOk, err = xpcall(compiled, function(e)
+        return tostring(e) .. "\n" .. debug.traceback("", 2)
+    end)
+
+    if not execOk then
+        local msg = "[SBB Debug] Runtime error:\n" .. tostring(err)
+        warn(msg)
+        if setclipboard then pcall(setclipboard, msg) end
+        ui:SetState("Runtime error (copied)", "Failed", 1.0, "error")
+        ui:Dismiss(5)
+    else
+        ui:SetState("Ready", "Ready", 1.0, "success")
+        ui:Dismiss(0.65)
+    end
+end)
